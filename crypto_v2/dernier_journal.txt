@@ -42,16 +42,18 @@
   "signal_depuis_fin": str(pd.Timestamp(S["signal_depuis"]) + pd.Timedelta(hours=4)) if S["signal_depuis"] else None,
 /home/runner/work/ia-crypto-signal/ia-crypto-signal/crypto_v2/run.py:381: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
   nxt = (now.normalize() + pd.Timedelta(hours=4, minutes=30))
+/home/runner/work/ia-crypto-signal/ia-crypto-signal/crypto_v2/run.py:383: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  nxt += pd.Timedelta(days=1)
 /home/runner/work/ia-crypto-signal/ia-crypto-signal/crypto_v2/run.py:385: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
   out = {"genere_le": now.strftime("%Y-%m-%d %H:%M UTC"), "donnees_jusqu_au": str(last_bar + pd.Timedelta(hours=4)),
-ADA : dernière bougie 2026-12-03 00:00:00 (terminée à +4 h), prix 0.1455
-AVAX : dernière bougie 2026-12-03 00:00:00 (terminée à +4 h), prix 6.44
-DOGE : dernière bougie 2026-12-03 00:00:00 (terminée à +4 h), prix 0.05801
-DOT : dernière bougie 2026-12-03 00:00:00 (terminée à +4 h), prix 0.663
-ETH : dernière bougie 2026-12-03 00:00:00 (terminée à +4 h), prix 1663.63
-LTC : dernière bougie 2026-12-03 00:00:00 (terminée à +4 h), prix 41.62
-SOL : dernière bougie 2026-12-03 00:00:00 (terminée à +4 h), prix 71.29
-XLM : dernière bougie 2026-12-03 00:00:00 (terminée à +4 h), prix 0.1211
-XRP : dernière bougie 2026-12-03 00:00:00 (terminée à +4 h), prix 0.9309
-Achat seulement : 985.01 $ (garder 653.65 $) | XRP DEHORS, XLM DEHORS, SOL DEHORS, DOT DEHORS, AVAX DEHORS
-Achat et vente : 1305.21 $ (garder 664.94 $) | ETH VENDRE, XRP VENDRE, ADA VENDRE, DOGE VENDRE, SOL VENDRE, LTC VENDRE, DOT VENDRE, AVAX VENDRE
+ADA : dernière bougie 2026-12-04 00:00:00 (terminée à +4 h), prix 0.1402
+AVAX : dernière bougie 2026-12-04 00:00:00 (terminée à +4 h), prix 6.174
+DOGE : dernière bougie 2026-12-04 00:00:00 (terminée à +4 h), prix 0.05613
+DOT : dernière bougie 2026-12-04 00:00:00 (terminée à +4 h), prix 0.625
+ETH : dernière bougie 2026-12-04 00:00:00 (terminée à +4 h), prix 1589.67
+LTC : dernière bougie 2026-12-04 00:00:00 (terminée à +4 h), prix 39.81
+SOL : dernière bougie 2026-12-04 00:00:00 (terminée à +4 h), prix 68.09
+XLM : dernière bougie 2026-12-04 00:00:00 (terminée à +4 h), prix 0.1149
+XRP : dernière bougie 2026-12-04 00:00:00 (terminée à +4 h), prix 0.8506
+Achat seulement : 984.7 $ (garder 616.76 $) | XRP DEHORS, XLM ACHETER, SOL DEHORS, DOT DEHORS, AVAX DEHORS
+Achat et vente : 1351.35 $ (garder 632.85 $) | ETH VENDRE, XRP VENDRE, ADA VENDRE, DOGE VENDRE, SOL VENDRE, LTC VENDRE, DOT VENDRE, AVAX VENDRE
