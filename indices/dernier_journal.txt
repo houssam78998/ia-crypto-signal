@@ -21,11 +21,11 @@
 /home/runner/work/ia-crypto-signal/ia-crypto-signal/indices/run.py:309: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
   "frais_pct": FRAIS * 100, "termine": bool(maintenant >= PAPER_END + pd.Timedelta(days=1))},
   Databento EQUS.MINI QQQ : coût estimé 0.0002 $
-  QQQ : source Databento EQUS.MINI (coût 0.0002 $), écart de prix 0.15%, 13 jour(s) après le 2026-11-13
-QQQ : 6977 jours, dernière clôture 2026-12-03 à 672.94
+  QQQ : source Databento EQUS.MINI (coût 0.0002 $), écart de prix 0.15%, 14 jour(s) après le 2026-11-13
+QQQ : 6978 jours, dernière clôture 2026-12-04 à 649.05
   Databento EQUS.MINI SPY : coût estimé 0.0002 $
-  SPY : source Databento EQUS.MINI (coût 0.0002 $), écart de prix 0.21%, 13 jour(s) après le 2026-11-13
-SPY : 5477 jours, dernière clôture 2026-12-03 à 738.78
-Nasdaq — achat seulement | c2 ACHETER 1058.84 $ (garder 1015.45 $) ; c3 ACHETER 1015.45 $ (garder 1015.45 $)
-Nasdaq — achat et vente | c2 ACHETER 1015.45 $ (garder 1015.45 $) ; c3 ACHETER 1015.45 $ (garder 1015.45 $)
-S&P 500 — achat seulement | c2 DEHORS 996.18 $ (garder 1003.00 $) ; c3 ACHETER 1003.00 $ (garder 1003.00 $)
+  SPY : source Databento EQUS.MINI (coût 0.0002 $), écart de prix 0.21%, 14 jour(s) après le 2026-11-13
+SPY : 5478 jours, dernière clôture 2026-12-04 à 727.00
+Nasdaq — achat seulement | c2 ACHETER 1021.25 $ (garder 979.40 $) ; c3 ACHETER 979.40 $ (garder 979.40 $)
+Nasdaq — achat et vente | c2 ACHETER 979.40 $ (garder 979.40 $) ; c3 ACHETER 979.40 $ (garder 979.40 $)
+S&P 500 — achat seulement | c2 ACHETER 995.68 $ (garder 987.01 $) ; c3 ACHETER 987.01 $ (garder 987.01 $)
