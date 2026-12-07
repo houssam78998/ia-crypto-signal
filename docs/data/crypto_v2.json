@@ -1,12 +1,12 @@
 {
- "genere_le": "2026-12-06 13:43 UTC",
- "donnees_jusqu_au": "2026-12-06 12:00:00",
- "prochaine_mise_a_jour": "2026-12-07 04:30:00",
+ "genere_le": "2026-12-07 15:46 UTC",
+ "donnees_jusqu_au": "2026-12-07 12:00:00",
+ "prochaine_mise_a_jour": "2026-12-08 04:30:00",
  "test": {
   "debut": "2026-10-21",
   "fin": "2027-04-21",
   "capital": 1000.0,
-  "jours_ecoules": 46,
+  "jours_ecoules": 47,
   "jours_total": 182,
   "frais_pct": 0.15,
   "termine": false
@@ -18,12 +18,12 @@
    "long_only": true,
    "commence": true,
    "capital": 1000.0,
-   "valeur": 988.32,
-   "rendement_pct": -1.17,
-   "garder_valeur": 556.12,
-   "garder_rendement_pct": -44.39,
-   "sharpe": -0.84,
-   "garder_sharpe": -7.3,
+   "valeur": 1000.35,
+   "rendement_pct": 0.04,
+   "garder_valeur": 579.98,
+   "garder_rendement_pct": -42.0,
+   "sharpe": 0.02,
+   "garder_sharpe": -6.53,
    "pire_baisse_pct": -3.69,
    "garder_pire_baisse_pct": -47.44,
    "frais": 6.21,
@@ -258,6 +258,11 @@
      "d": "2026-12-06",
      "robot": 988.32,
      "garder": 556.12
+    },
+    {
+     "d": "2026-12-07",
+     "robot": 1000.35,
+     "garder": 579.98
     }
    ],
    "marches": [
@@ -289,13 +294,13 @@
       ],
       "change": true
      },
-     "derniere_decision": "2026-12-06 00:00:00",
-     "prix_actuel": 0.7473,
+     "derniere_decision": "2026-12-07 00:00:00",
+     "prix_actuel": 0.7993,
      "part": 200.0,
      "valeur": 197.04,
      "rendement_pct": -1.48,
-     "garder_valeur": 112.01,
-     "garder_rendement_pct": -44.0,
+     "garder_valeur": 119.8,
+     "garder_rendement_pct": -40.1,
      "frais": 1.78,
      "changements": 6,
      "backtest": {
@@ -964,6 +969,20 @@
         0
        ],
        "change": false
+      },
+      {
+       "date": "2026-12-07 00:00:00",
+       "fin": "2026-12-07 04:00:00",
+       "initial": false,
+       "signal": "DEHORS",
+       "ancien": "DEHORS",
+       "prix": 0.7769,
+       "votes": [
+        0,
+        0,
+        0
+       ],
+       "change": false
       }
      ]
     },
@@ -995,13 +1014,13 @@
       ],
       "change": true
      },
-     "derniere_decision": "2026-12-06 00:00:00",
-     "prix_actuel": 0.1164,
+     "derniere_decision": "2026-12-07 00:00:00",
+     "prix_actuel": 0.1231,
      "part": 200.0,
-     "valeur": 209.04,
-     "rendement_pct": 4.52,
-     "garder_valeur": 128.07,
-     "garder_rendement_pct": -35.96,
+     "valeur": 221.07,
+     "rendement_pct": 10.54,
+     "garder_valeur": 135.44,
+     "garder_rendement_pct": -32.28,
      "frais": 2.68,
      "changements": 9,
      "backtest": {
@@ -1670,6 +1689,20 @@
         1
        ],
        "change": false
+      },
+      {
+       "date": "2026-12-07 00:00:00",
+       "fin": "2026-12-07 04:00:00",
+       "initial": false,
+       "signal": "ACHETER",
+       "ancien": "ACHETER",
+       "prix": 0.119,
+       "votes": [
+        1,
+        1,
+        1
+       ],
+       "change": false
       }
      ]
     },
@@ -1701,13 +1734,13 @@
       ],
       "change": true
      },
-     "derniere_decision": "2026-12-06 00:00:00",
-     "prix_actuel": 60.0,
+     "derniere_decision": "2026-12-07 00:00:00",
+     "prix_actuel": 62.23,
      "part": 200.0,
      "valeur": 200.0,
      "rendement_pct": 0.0,
-     "garder_valeur": 113.19,
-     "garder_rendement_pct": -43.41,
+     "garder_valeur": 117.39,
+     "garder_rendement_pct": -41.3,
      "frais": 0.0,
      "changements": 0,
      "backtest": {
@@ -2376,6 +2409,20 @@
         0
        ],
        "change": false
+      },
+      {
+       "date": "2026-12-07 00:00:00",
+       "fin": "2026-12-07 04:00:00",
+       "initial": false,
+       "signal": "DEHORS",
+       "ancien": "DEHORS",
+       "prix": 61.43,
+       "votes": [
+        0,
+        0,
+        0
+       ],
+       "change": false
       }
      ]
     },
@@ -2407,13 +2454,13 @@
       ],
       "change": true
      },
-     "derniere_decision": "2026-12-06 00:00:00",
-     "prix_actuel": 0.52,
+     "derniere_decision": "2026-12-07 00:00:00",
+     "prix_actuel": 0.522,
      "part": 200.0,
      "valeur": 191.72,
      "rendement_pct": -4.14,
-     "garder_valeur": 89.29,
-     "garder_rendement_pct": -55.36,
+     "garder_valeur": 89.63,
+     "garder_rendement_pct": -55.18,
      "frais": 1.16,
      "changements": 4,
      "backtest": {
@@ -3082,6 +3129,20 @@
         0
        ],
        "change": true
+      },
+      {
+       "date": "2026-12-07 00:00:00",
+       "fin": "2026-12-07 04:00:00",
+       "initial": false,
+       "signal": "DEHORS",
+       "ancien": "DEHORS",
+       "prix": 0.519,
+       "votes": [
+        0,
+        0,
+        0
+       ],
+       "change": false
       }
      ]
     },
@@ -3113,13 +3174,13 @@
       ],
       "change": true
      },
-     "derniere_decision": "2026-12-06 00:00:00",
-     "prix_actuel": 5.517,
+     "derniere_decision": "2026-12-07 00:00:00",
+     "prix_actuel": 5.719,
      "part": 200.0,
      "valeur": 190.52,
      "rendement_pct": -4.74,
-     "garder_valeur": 113.56,
-     "garder_rendement_pct": -43.22,
+     "garder_valeur": 117.72,
+     "garder_rendement_pct": -41.14,
      "frais": 0.59,
      "changements": 2,
      "backtest": {
@@ -3788,6 +3849,20 @@
         0
        ],
        "change": false
+      },
+      {
+       "date": "2026-12-07 00:00:00",
+       "fin": "2026-12-07 04:00:00",
+       "initial": false,
+       "signal": "DEHORS",
+       "ancien": "DEHORS",
+       "prix": 5.732,
+       "votes": [
+        0,
+        0,
+        0
+       ],
+       "change": false
       }
      ]
     }
@@ -3817,13 +3892,13 @@
    "long_only": false,
    "commence": true,
    "capital": 1000.0,
-   "valeur": 1461.03,
-   "rendement_pct": 46.1,
-   "garder_valeur": 547.62,
-   "garder_rendement_pct": -45.24,
-   "sharpe": 7.77,
-   "garder_sharpe": -7.19,
-   "pire_baisse_pct": -3.41,
+   "valeur": 1415.32,
+   "rendement_pct": 41.53,
+   "garder_valeur": 574.38,
+   "garder_rendement_pct": -42.56,
+   "sharpe": 6.79,
+   "garder_sharpe": -6.36,
+   "pire_baisse_pct": -4.75,
    "garder_pire_baisse_pct": -47.16,
    "frais": 8.29,
    "changements": 27,
@@ -4057,6 +4132,11 @@
      "d": "2026-12-06",
      "robot": 1461.03,
      "garder": 547.62
+    },
+    {
+     "d": "2026-12-07",
+     "robot": 1415.32,
+     "garder": 574.38
     }
    ],
    "marches": [
@@ -4088,13 +4168,13 @@
       ],
       "change": true
      },
-     "derniere_decision": "2026-12-06 00:00:00",
-     "prix_actuel": 1405.31,
+     "derniere_decision": "2026-12-07 00:00:00",
+     "prix_actuel": 1479.21,
      "part": 125.0,
-     "valeur": 145.39,
-     "rendement_pct": 16.31,
-     "garder_valeur": 71.76,
-     "garder_rendement_pct": -42.59,
+     "valeur": 139.86,
+     "rendement_pct": 11.89,
+     "garder_valeur": 75.53,
+     "garder_rendement_pct": -39.57,
      "frais": 1.97,
      "changements": 6,
      "backtest": {
@@ -4763,6 +4843,20 @@
         -1
        ],
        "change": false
+      },
+      {
+       "date": "2026-12-07 00:00:00",
+       "fin": "2026-12-07 04:00:00",
+       "initial": false,
+       "signal": "VENDRE",
+       "ancien": "VENDRE",
+       "prix": 1468.43,
+       "votes": [
+        -1,
+        -1,
+        -1
+       ],
+       "change": false
       }
      ]
     },
@@ -4775,7 +4869,7 @@
      "votes": [
       -1,
       -1,
-      -1
+      1
      ],
      "signal_depuis": "2026-11-30 00:00:00",
      "signal_depuis_fin": "2026-11-30 04:00:00",
@@ -4794,13 +4888,13 @@
       ],
       "change": true
      },
-     "derniere_decision": "2026-12-06 00:00:00",
-     "prix_actuel": 0.7473,
+     "derniere_decision": "2026-12-07 00:00:00",
+     "prix_actuel": 0.7993,
      "part": 125.0,
-     "valeur": 206.76,
-     "rendement_pct": 65.4,
-     "garder_valeur": 70.0,
-     "garder_rendement_pct": -44.0,
+     "valeur": 197.33,
+     "rendement_pct": 57.87,
+     "garder_valeur": 74.87,
+     "garder_rendement_pct": -40.1,
      "frais": 1.99,
      "changements": 7,
      "backtest": {
@@ -5469,6 +5563,20 @@
         -1
        ],
        "change": false
+      },
+      {
+       "date": "2026-12-07 00:00:00",
+       "fin": "2026-12-07 04:00:00",
+       "initial": false,
+       "signal": "VENDRE",
+       "ancien": "VENDRE",
+       "prix": 0.7769,
+       "votes": [
+        -1,
+        -1,
+        1
+       ],
+       "change": false
       }
      ]
     },
@@ -5500,13 +5608,13 @@
       ],
       "change": true
      },
-     "derniere_decision": "2026-12-06 00:00:00",
-     "prix_actuel": 0.1243,
+     "derniere_decision": "2026-12-07 00:00:00",
+     "prix_actuel": 0.1308,
      "part": 125.0,
-     "valeur": 207.77,
-     "rendement_pct": 66.22,
-     "garder_valeur": 69.54,
-     "garder_rendement_pct": -44.37,
+     "valeur": 199.56,
+     "rendement_pct": 59.65,
+     "garder_valeur": 73.18,
+     "garder_rendement_pct": -41.46,
      "frais": 1.25,
      "changements": 3,
      "backtest": {
@@ -6175,6 +6283,20 @@
         -1
        ],
        "change": false
+      },
+      {
+       "date": "2026-12-07 00:00:00",
+       "fin": "2026-12-07 04:00:00",
+       "initial": false,
+       "signal": "VENDRE",
+       "ancien": "VENDRE",
+       "prix": 0.129,
+       "votes": [
+        -1,
+        -1,
+        -1
+       ],
+       "change": false
       }
      ]
     },
@@ -6186,7 +6308,7 @@
      "apercu": null,
      "votes": [
       0,
-      0,
+      -1,
       -1
      ],
      "signal_depuis": "2026-12-06 00:00:00",
@@ -6206,13 +6328,13 @@
       ],
       "change": true
      },
-     "derniere_decision": "2026-12-06 00:00:00",
-     "prix_actuel": 0.04687,
+     "derniere_decision": "2026-12-07 00:00:00",
+     "prix_actuel": 0.04987,
      "part": 125.0,
-     "valeur": 173.77,
-     "rendement_pct": 39.01,
-     "garder_valeur": 71.79,
-     "garder_rendement_pct": -42.57,
+     "valeur": 161.9,
+     "rendement_pct": 29.52,
+     "garder_valeur": 76.38,
+     "garder_rendement_pct": -38.89,
      "frais": 0.73,
      "changements": 3,
      "backtest": {
@@ -6881,6 +7003,20 @@
         -1
        ],
        "change": true
+      },
+      {
+       "date": "2026-12-07 00:00:00",
+       "fin": "2026-12-07 04:00:00",
+       "initial": false,
+       "signal": "VENDRE",
+       "ancien": "VENDRE",
+       "prix": 0.04933,
+       "votes": [
+        0,
+        -1,
+        -1
+       ],
+       "change": false
       }
      ]
     },
@@ -6912,13 +7048,13 @@
       ],
       "change": true
      },
-     "derniere_decision": "2026-12-06 00:00:00",
-     "prix_actuel": 60.0,
+     "derniere_decision": "2026-12-07 00:00:00",
+     "prix_actuel": 62.23,
      "part": 125.0,
-     "valeur": 178.88,
-     "rendement_pct": 43.11,
-     "garder_valeur": 70.74,
-     "garder_rendement_pct": -43.41,
+     "valeur": 176.25,
+     "rendement_pct": 41.0,
+     "garder_valeur": 73.37,
+     "garder_rendement_pct": -41.3,
      "frais": 0.19,
      "changements": 1,
      "backtest": {
@@ -7587,6 +7723,20 @@
         -1
        ],
        "change": false
+      },
+      {
+       "date": "2026-12-07 00:00:00",
+       "fin": "2026-12-07 04:00:00",
+       "initial": false,
+       "signal": "VENDRE",
+       "ancien": "VENDRE",
+       "prix": 61.43,
+       "votes": [
+        -1,
+        -1,
+        -1
+       ],
+       "change": false
       }
      ]
     },
@@ -7618,13 +7768,13 @@
       ],
       "change": true
      },
-     "derniere_decision": "2026-12-06 00:00:00",
-     "prix_actuel": 33.01,
+     "derniere_decision": "2026-12-07 00:00:00",
+     "prix_actuel": 35.2,
      "part": 125.0,
-     "valeur": 182.61,
-     "rendement_pct": 46.09,
-     "garder_valeur": 67.01,
-     "garder_rendement_pct": -46.39,
+     "valeur": 178.16,
+     "rendement_pct": 42.53,
+     "garder_valeur": 71.46,
+     "garder_rendement_pct": -42.83,
      "frais": 0.19,
      "changements": 1,
      "backtest": {
@@ -8293,6 +8443,20 @@
         -1
        ],
        "change": false
+      },
+      {
+       "date": "2026-12-07 00:00:00",
+       "fin": "2026-12-07 04:00:00",
+       "initial": false,
+       "signal": "VENDRE",
+       "ancien": "VENDRE",
+       "prix": 35.19,
+       "votes": [
+        -1,
+        -1,
+        -1
+       ],
+       "change": false
       }
      ]
     },
@@ -8324,13 +8488,13 @@
       ],
       "change": true
      },
-     "derniere_decision": "2026-12-06 00:00:00",
-     "prix_actuel": 0.52,
+     "derniere_decision": "2026-12-07 00:00:00",
+     "prix_actuel": 0.522,
      "part": 125.0,
-     "valeur": 189.6,
-     "rendement_pct": 51.68,
-     "garder_valeur": 55.81,
-     "garder_rendement_pct": -55.36,
+     "valeur": 189.36,
+     "rendement_pct": 51.49,
+     "garder_valeur": 56.02,
+     "garder_rendement_pct": -55.18,
      "frais": 0.96,
      "changements": 3,
      "backtest": {
@@ -8999,6 +9163,20 @@
         -1
        ],
        "change": false
+      },
+      {
+       "date": "2026-12-07 00:00:00",
+       "fin": "2026-12-07 04:00:00",
+       "initial": false,
+       "signal": "VENDRE",
+       "ancien": "VENDRE",
+       "prix": 0.519,
+       "votes": [
+        -1,
+        -1,
+        -1
+       ],
+       "change": false
       }
      ]
     },
@@ -9030,13 +9208,13 @@
       ],
       "change": true
      },
-     "derniere_decision": "2026-12-06 00:00:00",
-     "prix_actuel": 5.517,
+     "derniere_decision": "2026-12-07 00:00:00",
+     "prix_actuel": 5.719,
      "part": 125.0,
-     "valeur": 176.25,
-     "rendement_pct": 41.0,
-     "garder_valeur": 70.97,
-     "garder_rendement_pct": -43.22,
+     "valeur": 172.9,
+     "rendement_pct": 38.32,
+     "garder_valeur": 73.57,
+     "garder_rendement_pct": -41.14,
      "frais": 1.01,
      "changements": 3,
      "backtest": {
@@ -9699,6 +9877,20 @@
        "signal": "VENDRE",
        "ancien": "VENDRE",
        "prix": 5.474,
+       "votes": [
+        -1,
+        -1,
+        -1
+       ],
+       "change": false
+      },
+      {
+       "date": "2026-12-07 00:00:00",
+       "fin": "2026-12-07 04:00:00",
+       "initial": false,
+       "signal": "VENDRE",
+       "ancien": "VENDRE",
+       "prix": 5.732,
        "votes": [
         -1,
         -1,

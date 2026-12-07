@@ -46,14 +46,14 @@
   nxt += pd.Timedelta(days=1)
 /home/runner/work/ia-crypto-signal/ia-crypto-signal/crypto_v2/run.py:385: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
   out = {"genere_le": now.strftime("%Y-%m-%d %H:%M UTC"), "donnees_jusqu_au": str(last_bar + pd.Timedelta(hours=4)),
-ADA : dernière bougie 2026-12-06 08:00:00 (terminée à +4 h), prix 0.1243
-AVAX : dernière bougie 2026-12-06 08:00:00 (terminée à +4 h), prix 5.517
-DOGE : dernière bougie 2026-12-06 08:00:00 (terminée à +4 h), prix 0.04687
-DOT : dernière bougie 2026-12-06 08:00:00 (terminée à +4 h), prix 0.52
-ETH : dernière bougie 2026-12-06 08:00:00 (terminée à +4 h), prix 1405.31
-LTC : dernière bougie 2026-12-06 08:00:00 (terminée à +4 h), prix 33.01
-SOL : dernière bougie 2026-12-06 08:00:00 (terminée à +4 h), prix 60
-XLM : dernière bougie 2026-12-06 08:00:00 (terminée à +4 h), prix 0.1164
-XRP : dernière bougie 2026-12-06 08:00:00 (terminée à +4 h), prix 0.7473
-Achat seulement : 988.32 $ (garder 556.12 $) | XRP DEHORS, XLM ACHETER, SOL DEHORS, DOT DEHORS, AVAX DEHORS
-Achat et vente : 1461.03 $ (garder 547.62 $) | ETH VENDRE, XRP VENDRE, ADA VENDRE, DOGE VENDRE, SOL VENDRE, LTC VENDRE, DOT VENDRE, AVAX VENDRE
+ADA : dernière bougie 2026-12-07 08:00:00 (terminée à +4 h), prix 0.1308
+AVAX : dernière bougie 2026-12-07 08:00:00 (terminée à +4 h), prix 5.719
+DOGE : dernière bougie 2026-12-07 08:00:00 (terminée à +4 h), prix 0.04987
+DOT : dernière bougie 2026-12-07 08:00:00 (terminée à +4 h), prix 0.522
+ETH : dernière bougie 2026-12-07 08:00:00 (terminée à +4 h), prix 1479.21
+LTC : dernière bougie 2026-12-07 08:00:00 (terminée à +4 h), prix 35.2
+SOL : dernière bougie 2026-12-07 08:00:00 (terminée à +4 h), prix 62.23
+XLM : dernière bougie 2026-12-07 08:00:00 (terminée à +4 h), prix 0.1231
+XRP : dernière bougie 2026-12-07 08:00:00 (terminée à +4 h), prix 0.7993
+Achat seulement : 1000.35 $ (garder 579.98 $) | XRP DEHORS, XLM ACHETER, SOL DEHORS, DOT DEHORS, AVAX DEHORS
+Achat et vente : 1415.32 $ (garder 574.38 $) | ETH VENDRE, XRP VENDRE, ADA VENDRE, DOGE VENDRE, SOL VENDRE, LTC VENDRE, DOT VENDRE, AVAX VENDRE
