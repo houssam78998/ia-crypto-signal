@@ -5,7 +5,7 @@ gymnasium==1.4.0
 numpy>=1.26,<3
 pandas>=2.2,<3
 requests>=2.31
-# seulement pour les matières premières :
+# seulement pour les matières premières (et, en option, les prix des indices) :
 databento==0.87.0
 # seulement pour le serveur web (application non Python) :
 fastapi>=0.110

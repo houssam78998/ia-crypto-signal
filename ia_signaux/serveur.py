@@ -6,9 +6,9 @@
 Puis, depuis l'application : GET http://ADRESSE:8000/crypto_v2/achat_seul  (réponse en JSON)
 """
 from fastapi import FastAPI, HTTPException
-from . import signal_v4, signal_v5, signal_crypto_v2, signaux_crypto_v2, signal_matiere
+from . import signal_v4, signal_v5, signal_crypto_v2, signaux_crypto_v2, signal_matiere, signal_indice, signaux_indices
 
-app = FastAPI(title="ia_signaux", version="1.0.0")
+app = FastAPI(title="ia_signaux", version="1.1.0")
 
 
 def _ok(f, *a, **k):
@@ -43,3 +43,13 @@ def crypto_v2_un(version: str, symbole: str, position: int | None = None):
 @app.get("/matieres/{marche}")
 def matiere(marche: str, position: int | None = None):
     return _ok(signal_matiere, marche.upper(), position)
+
+
+@app.get("/indices")
+def indices_tout():
+    return _ok(signaux_indices)
+
+
+@app.get("/indices/{cas}/{equipe}")
+def indice(cas: str, equipe: str, position: int | None = None):
+    return _ok(signal_indice, cas, equipe.lower(), position)

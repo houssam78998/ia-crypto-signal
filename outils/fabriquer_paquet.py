@@ -57,6 +57,11 @@ def main():
         dd = M / "matieres" / d.name; dd.mkdir(parents=True)
         for f in d.iterdir():
             shutil.copy(f, dd)
+    for t in ["QQQ", "SPY"]:
+        dd = M / "indices" / t; dd.mkdir(parents=True)
+        for f in (REPO / "indices" / "modeles" / t).iterdir():
+            shutil.copy(f, dd)
+        shutil.copy(REPO / "indices" / "donnees" / f"{t.lower()}_base.csv", dd / "base.csv")
     for f in ["GUIDE.md", "exemple.py", "requirements.txt", "verifier.py"]:
         shutil.copy(REPO / "ia_signaux_docs" / f, BUILD / f)
     out = DIST / "ia_signaux.zip"
