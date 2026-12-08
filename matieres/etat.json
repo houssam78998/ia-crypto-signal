@@ -1,10 +1,10 @@
 {
  "SI": {
-  "dernier_traite": "2026-12-04 12:00:00",
-  "derniere_decision": "2026-12-04 00:00:00",
+  "dernier_traite": "2026-12-07 16:00:00",
+  "derniere_decision": "2026-12-06 20:00:00",
   "position": 0,
   "robot": 0.8493371965014659,
-  "garder": 0.7764667522062132,
+  "garder": 0.7694784662133577,
   "frais": 0.9859876661553388,
   "changements": 4,
   "decisions": [
@@ -239,22 +239,27 @@
     "d": "2026-12-05",
     "robot": 849.34,
     "garder": 776.47
+   },
+   {
+    "d": "2026-12-08",
+    "robot": 849.34,
+    "garder": 769.48
    }
   ],
   "votes": [
-   0,
    1,
+   0,
    0
   ],
   "prix_reference": 42.445,
   "signal_depuis": "2026-11-24 00:00:00"
  },
  "LE": {
-  "dernier_traite": "2026-12-04 12:00:00",
+  "dernier_traite": "2026-12-07 16:00:00",
   "derniere_decision": "2026-12-03 12:00:00",
   "position": 0,
   "robot": 1.0312011495255216,
-  "garder": 0.9440201836627358,
+  "garder": 0.9491501473008894,
   "frais": 0.5077377873813804,
   "changements": 2,
   "decisions": [
@@ -463,6 +468,11 @@
     "d": "2026-12-05",
     "robot": 1031.2,
     "garder": 944.02
+   },
+   {
+    "d": "2026-12-08",
+    "robot": 1031.2,
+    "garder": 949.15
    }
   ],
   "votes": [
@@ -474,13 +484,13 @@
   "signal_depuis": "2026-11-30 12:00:00"
  },
  "HG": {
-  "dernier_traite": "2026-12-04 12:00:00",
-  "derniere_decision": "2026-12-04 00:00:00",
-  "position": 1,
-  "robot": 0.8709159618937333,
-  "garder": 0.8387058624389137,
-  "frais": 2.0863514477427554,
-  "changements": 9,
+  "dernier_traite": "2026-12-07 16:00:00",
+  "derniere_decision": "2026-12-06 20:00:00",
+  "position": 0,
+  "robot": 0.8795040879911742,
+  "garder": 0.8279169740381291,
+  "frais": 2.306227469740549,
+  "changements": 10,
   "decisions": [
    {
     "date": "2026-10-20 20:00:00",
@@ -609,6 +619,19 @@
      1,
      1,
      1
+    ],
+    "change": true
+   },
+   {
+    "date": "2026-12-06 20:00:00",
+    "fin": "2026-12-07 00:00:00",
+    "initial": false,
+    "signal": "DEHORS",
+    "prix": 5.693,
+    "votes": [
+     0,
+     0,
+     0
     ],
     "change": true
    }
@@ -778,14 +801,19 @@
     "d": "2026-12-05",
     "robot": 870.92,
     "garder": 838.71
+   },
+   {
+    "d": "2026-12-08",
+    "robot": 879.5,
+    "garder": 827.92
    }
   ],
   "votes": [
-   1,
-   1,
-   1
+   0,
+   0,
+   0
   ],
-  "prix_reference": 5.575,
-  "signal_depuis": "2026-12-04 00:00:00"
+  "prix_reference": 5.693,
+  "signal_depuis": "2026-12-06 20:00:00"
  }
 }
