@@ -34,7 +34,7 @@
   "signal_depuis_fin": str(pd.Timestamp(S["signal_depuis"]) + pd.Timedelta(hours=4)) if S["signal_depuis"] else None, "prix_reference": S["prix_reference"],
 /home/runner/work/ia-crypto-signal/ia-crypto-signal/matieres/run.py:246: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
   "dernier_changement": last, "prix_actuel": float(info["prix"].iloc[-1]), "bougie": str(info["t"].iloc[-1] + pd.Timedelta(hours=4)),
-Databento : 2026-12-05T21:00:00 → 2026-12-08T22:00:00, coût estimé 0.0010 $
-Argent: DEHORS | robot 849.34 $ | garder 773.23 $
-Bovins: DEHORS | robot 1031.2 $ | garder 939.53 $
-Cuivre: ACHETER | robot 881.65 $ | garder 830.6 $
+Databento : 2026-12-06T21:00:00 → 2026-12-10T02:00:00, coût estimé 0.0220 $
+Argent: DEHORS | robot 849.34 $ | garder 799.82 $
+Bovins: DEHORS | robot 1031.2 $ | garder 939.85 $
+Cuivre: DEHORS | robot 895.96 $ | garder 844.29 $
