@@ -1,11 +1,11 @@
 {
- "genere_le": "2026-12-11 11:39 UTC",
- "donnees_jusqu_au": "2026-12-11 00:00:00",
+ "genere_le": "2026-12-12 11:54 UTC",
+ "donnees_jusqu_au": "2026-12-11 20:00:00",
  "test": {
   "debut": "2026-10-20",
   "fin": "2027-04-20",
   "capital": 1000.0,
-  "jours_ecoules": 51,
+  "jours_ecoules": 52,
   "jours_total": 182,
   "frais_aller_retour_pct": 0.05,
   "termine": false
@@ -44,19 +44,19 @@
     ],
     "change": true
    },
-   "prix_actuel": 42.855,
-   "bougie": "2026-12-11 00:00:00",
-   "prochaine_decision_jours": 1.0,
-   "valeur": 849.12,
-   "rendement_pct": -15.09,
-   "garder_valeur": 730.45,
-   "garder_rendement_pct": -26.96,
+   "prix_actuel": 43.755,
+   "bougie": "2026-12-11 20:00:00",
+   "prochaine_decision_jours": 0.2,
+   "valeur": 866.96,
+   "rendement_pct": -13.3,
+   "garder_valeur": 745.79,
+   "garder_rendement_pct": -25.42,
    "frais": 1.2,
    "changements": 5,
    "pire_baisse_pct": -21.22,
    "garder_pire_baisse_pct": -29.66,
-   "sharpe": -3.296518798505712,
-   "garder_sharpe": -3.9459668389946763,
+   "sharpe": -2.7882102376164983,
+   "garder_sharpe": -3.596372053984782,
    "courbe": [
     {
      "d": "2026-10-22",
@@ -242,6 +242,11 @@
      "d": "2026-12-11",
      "robot": 849.12,
      "garder": 730.45
+    },
+    {
+     "d": "2026-12-12",
+     "robot": 866.96,
+     "garder": 745.79
     }
    ],
    "decisions": [
@@ -335,42 +340,42 @@
     "garder": 8.2
    },
    "commence": true,
-   "signal": "DEHORS",
+   "signal": "ACHETER",
    "apercu": null,
    "votes": [
     0,
-    0,
-    0
+    1,
+    1
    ],
-   "signal_depuis": "2026-11-30 12:00:00",
-   "signal_depuis_fin": "2026-11-30 16:00:00",
-   "prix_reference": 227.75,
+   "signal_depuis": "2026-12-11 12:00:00",
+   "signal_depuis_fin": "2026-12-11 16:00:00",
+   "prix_reference": 219.625,
    "dernier_changement": {
-    "date": "2026-11-30 12:00:00",
-    "fin": "2026-11-30 16:00:00",
+    "date": "2026-12-11 12:00:00",
+    "fin": "2026-12-11 16:00:00",
     "initial": false,
-    "signal": "DEHORS",
-    "prix": 227.75,
+    "signal": "ACHETER",
+    "prix": 219.625,
     "votes": [
-     1,
      0,
-     0
+     1,
+     1
     ],
     "change": true
    },
-   "prix_actuel": 221.475,
-   "bougie": "2026-12-10 20:00:00",
-   "prochaine_decision_jours": 0.5,
-   "valeur": 1031.2,
-   "rendement_pct": 3.12,
-   "garder_valeur": 946.8,
-   "garder_rendement_pct": -5.32,
-   "frais": 0.51,
-   "changements": 2,
+   "prix_actuel": 219.2,
+   "bougie": "2026-12-11 20:00:00",
+   "prochaine_decision_jours": 2.6,
+   "valeur": 1028.95,
+   "rendement_pct": 2.89,
+   "garder_valeur": 937.07,
+   "garder_rendement_pct": -6.29,
+   "frais": 0.77,
+   "changements": 3,
    "pire_baisse_pct": -1.23,
    "garder_pire_baisse_pct": -8.72,
-   "sharpe": 3.5559000643600314,
-   "garder_sharpe": -2.4352204353317024,
+   "sharpe": 3.230511449280496,
+   "garder_sharpe": -2.827628478535535,
    "courbe": [
     {
      "d": "2026-10-22",
@@ -556,6 +561,11 @@
      "d": "2026-12-11",
      "robot": 1031.2,
      "garder": 946.8
+    },
+    {
+     "d": "2026-12-12",
+     "robot": 1028.95,
+     "garder": 937.07
     }
    ],
    "decisions": [
@@ -597,6 +607,19 @@
       0
      ],
      "change": true
+    },
+    {
+     "date": "2026-12-11 12:00:00",
+     "fin": "2026-12-11 16:00:00",
+     "initial": false,
+     "signal": "ACHETER",
+     "prix": 219.625,
+     "votes": [
+      0,
+      1,
+      1
+     ],
+     "change": true
     }
    ]
   },
@@ -633,19 +656,19 @@
     ],
     "change": true
    },
-   "prix_actuel": 5.4935,
-   "bougie": "2026-12-11 00:00:00",
-   "prochaine_decision_jours": 1.0,
-   "valeur": 895.74,
-   "rendement_pct": -10.43,
-   "garder_valeur": 817.5,
-   "garder_rendement_pct": -18.25,
+   "prix_actuel": 5.482,
+   "bougie": "2026-12-11 20:00:00",
+   "prochaine_decision_jours": 0.2,
+   "valeur": 893.86,
+   "rendement_pct": -10.61,
+   "garder_valeur": 815.79,
+   "garder_rendement_pct": -18.42,
    "frais": 2.97,
    "changements": 13,
    "pire_baisse_pct": -17.92,
    "garder_pire_baisse_pct": -19.59,
-   "sharpe": -2.863489995484807,
-   "garder_sharpe": -4.666089875299444,
+   "sharpe": -2.8783028678705773,
+   "garder_sharpe": -4.650055201757572,
    "courbe": [
     {
      "d": "2026-10-22",
@@ -831,6 +854,11 @@
      "d": "2026-12-11",
      "robot": 895.74,
      "garder": 817.5
+    },
+    {
+     "d": "2026-12-12",
+     "robot": 893.86,
+     "garder": 815.79
     }
    ],
    "decisions": [
@@ -1020,8 +1048,8 @@
   }
  ],
  "total": {
-  "valeur": 2776.06,
-  "garder_valeur": 2494.75,
+  "valeur": 2789.77,
+  "garder_valeur": 2498.65,
   "capital": 3000.0
  },
  "verdict": {
