@@ -1,12 +1,12 @@
 {
  "SI": {
-  "dernier_traite": "2026-12-11 16:00:00",
-  "derniere_decision": "2026-12-10 20:00:00",
-  "position": 1,
-  "robot": 0.8669573759342766,
-  "garder": 0.745786472237578,
-  "frais": 1.198268881705924,
-  "changements": 5,
+  "dernier_traite": "2026-12-15 04:00:00",
+  "derniere_decision": "2026-12-14 16:00:00",
+  "position": 0,
+  "robot": 0.8693158001774656,
+  "garder": 0.7328325762508207,
+  "frais": 1.4155978317502904,
+  "changements": 6,
   "decisions": [
    {
     "date": "2026-10-20 20:00:00",
@@ -82,6 +82,19 @@
     "votes": [
      1,
      1,
+     0
+    ],
+    "change": true
+   },
+   {
+    "date": "2026-12-11 20:00:00",
+    "fin": "2026-12-12 00:00:00",
+    "initial": false,
+    "signal": "DEHORS",
+    "prix": 43.885,
+    "votes": [
+     1,
+     0,
      0
     ],
     "change": true
@@ -277,22 +290,27 @@
     "d": "2026-12-12",
     "robot": 866.96,
     "garder": 745.79
+   },
+   {
+    "d": "2026-12-15",
+    "robot": 869.32,
+    "garder": 732.83
    }
   ],
   "votes": [
    1,
-   1,
+   0,
    0
   ],
-  "prix_reference": 42.855,
-  "signal_depuis": "2026-12-10 20:00:00"
+  "prix_reference": 43.885,
+  "signal_depuis": "2026-12-11 20:00:00"
  },
  "LE": {
-  "dernier_traite": "2026-12-11 16:00:00",
+  "dernier_traite": "2026-12-14 16:00:00",
   "derniere_decision": "2026-12-11 12:00:00",
   "position": 1,
-  "robot": 1.0289483535708608,
-  "garder": 0.9370733579027355,
+  "robot": 1.0343465771411458,
+  "garder": 0.9419895730559659,
   "frais": 0.7654736246909155,
   "changements": 3,
   "decisions": [
@@ -539,6 +557,11 @@
     "d": "2026-12-12",
     "robot": 1028.95,
     "garder": 937.07
+   },
+   {
+    "d": "2026-12-15",
+    "robot": 1034.35,
+    "garder": 941.99
    }
   ],
   "votes": [
@@ -550,13 +573,13 @@
   "signal_depuis": "2026-12-11 12:00:00"
  },
  "HG": {
-  "dernier_traite": "2026-12-11 16:00:00",
-  "derniere_decision": "2026-12-10 20:00:00",
+  "dernier_traite": "2026-12-15 04:00:00",
+  "derniere_decision": "2026-12-14 16:00:00",
   "position": 1,
-  "robot": 0.8938627699984714,
-  "garder": 0.8157887753531089,
-  "frais": 2.9739734666280406,
-  "changements": 13,
+  "robot": 0.8975053386223125,
+  "garder": 0.7933925311556184,
+  "frais": 3.421266993558733,
+  "changements": 15,
   "decisions": [
    {
     "date": "2026-10-20 20:00:00",
@@ -733,6 +756,32 @@
     "initial": false,
     "signal": "ACHETER",
     "prix": 5.4935,
+    "votes": [
+     1,
+     1,
+     1
+    ],
+    "change": true
+   },
+   {
+    "date": "2026-12-11 20:00:00",
+    "fin": "2026-12-12 00:00:00",
+    "initial": false,
+    "signal": "DEHORS",
+    "prix": 5.4885,
+    "votes": [
+     0,
+     0,
+     1
+    ],
+    "change": true
+   },
+   {
+    "date": "2026-12-14 16:00:00",
+    "fin": "2026-12-14 20:00:00",
+    "initial": false,
+    "signal": "ACHETER",
+    "prix": 5.3135,
     "votes": [
      1,
      1,
@@ -931,6 +980,11 @@
     "d": "2026-12-12",
     "robot": 893.86,
     "garder": 815.79
+   },
+   {
+    "d": "2026-12-15",
+    "robot": 897.51,
+    "garder": 793.39
    }
   ],
   "votes": [
@@ -938,7 +992,7 @@
    1,
    1
   ],
-  "prix_reference": 5.4935,
-  "signal_depuis": "2026-12-10 20:00:00"
+  "prix_reference": 5.3135,
+  "signal_depuis": "2026-12-14 16:00:00"
  }
 }
