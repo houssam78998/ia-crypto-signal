@@ -1,6 +1,6 @@
 {
- "genere_le": "2026-12-19 02:03 UTC",
- "donnees_jusqu_au": "2026-12-18",
+ "genere_le": "2026-12-22 03:53 UTC",
+ "donnees_jusqu_au": "2026-12-21",
  "sources": {
   "QQQ": "Databento EQUS.MINI (coût 0.0002 $)",
   "SPY": "Databento EQUS.MINI (coût 0.0002 $)"
@@ -9,7 +9,7 @@
   "debut": "2026-11-17",
   "fin": "2027-05-17",
   "capital": 1000.0,
-  "jours_ecoules": 32,
+  "jours_ecoules": 35,
   "jours_total": 181,
   "frais_pct": 0.05,
   "termine": false
@@ -22,8 +22,8 @@
    "version": "achat_seul",
    "nom": "Nasdaq — achat seulement",
    "achat_vente": false,
-   "prix": 678.18,
-   "derniere_cloture": "2026-12-18",
+   "prix": 678.91,
+   "derniere_cloture": "2026-12-21",
    "equipes": [
     {
      "code": "c2",
@@ -33,13 +33,13 @@
      "apercu": null,
      "signal": "ACHETER",
      "votes": [
-      1,
+      0,
       1,
       1
      ],
      "signal_depuis": "2026-11-24",
      "prix_reference": 637.52,
-     "derniere_decision": "2026-12-18",
+     "derniere_decision": "2026-12-21",
      "dernier_changement": {
       "date": "2026-11-24",
       "signal": "ACHETER",
@@ -53,12 +53,12 @@
       "change": true,
       "initial": false
      },
-     "valeur": 1069.82,
-     "rendement_pct": 6.98,
-     "garder_valeur": 1025.98,
-     "garder_rendement_pct": 2.6,
-     "sharpe": 2.64,
-     "garder_sharpe": 0.75,
+     "valeur": 1070.97,
+     "rendement_pct": 7.1,
+     "garder_valeur": 1027.09,
+     "garder_rendement_pct": 2.71,
+     "sharpe": 2.62,
+     "garder_sharpe": 0.77,
      "pire_baisse_pct": -6.82,
      "garder_pire_baisse_pct": -7.39,
      "frais": 0.5,
@@ -178,6 +178,11 @@
        "d": "2026-12-18",
        "robot": 1069.82,
        "garder": 1025.98
+      },
+      {
+       "d": "2026-12-21",
+       "robot": 1070.97,
+       "garder": 1027.09
       }
      ],
      "decisions": [
@@ -474,6 +479,19 @@
        "prix": 678.18,
        "votes": [
         1,
+        1,
+        1
+       ],
+       "change": false,
+       "initial": false
+      },
+      {
+       "date": "2026-12-21",
+       "signal": "ACHETER",
+       "ancien": "ACHETER",
+       "prix": 678.91,
+       "votes": [
+        0,
         1,
         1
        ],
@@ -514,7 +532,7 @@
      "apercu": null,
      "signal": "ACHETER",
      "votes": [
-      1,
+      0,
       1,
       1,
       0,
@@ -523,11 +541,11 @@
       1,
       1,
       1,
-      1
+      0
      ],
      "signal_depuis": "2026-11-17",
      "prix_reference": 664.76,
-     "derniere_decision": "2026-12-18",
+     "derniere_decision": "2026-12-21",
      "dernier_changement": {
       "date": "2026-11-17",
       "signal": "ACHETER",
@@ -548,12 +566,12 @@
       "change": true,
       "initial": true
      },
-     "valeur": 1025.98,
-     "rendement_pct": 2.6,
-     "garder_valeur": 1025.98,
-     "garder_rendement_pct": 2.6,
-     "sharpe": 0.75,
-     "garder_sharpe": 0.75,
+     "valeur": 1027.09,
+     "rendement_pct": 2.71,
+     "garder_valeur": 1027.09,
+     "garder_rendement_pct": 2.71,
+     "sharpe": 0.77,
+     "garder_sharpe": 0.77,
      "pire_baisse_pct": -7.39,
      "garder_pire_baisse_pct": -7.39,
      "frais": 0.5,
@@ -673,6 +691,11 @@
        "d": "2026-12-18",
        "robot": 1025.98,
        "garder": 1025.98
+      },
+      {
+       "d": "2026-12-21",
+       "robot": 1027.09,
+       "garder": 1027.09
       }
      ],
      "decisions": [
@@ -1132,6 +1155,26 @@
         1,
         1,
         1
+       ],
+       "change": false,
+       "initial": false
+      },
+      {
+       "date": "2026-12-21",
+       "signal": "ACHETER",
+       "ancien": "ACHETER",
+       "prix": 678.91,
+       "votes": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
        ],
        "change": false,
        "initial": false
@@ -1171,8 +1214,8 @@
    "version": "achat_vente",
    "nom": "Nasdaq — achat et vente",
    "achat_vente": true,
-   "prix": 678.18,
-   "derniere_cloture": "2026-12-18",
+   "prix": 678.91,
+   "derniere_cloture": "2026-12-21",
    "equipes": [
     {
      "code": "c2",
@@ -1188,7 +1231,7 @@
      ],
      "signal_depuis": "2026-11-17",
      "prix_reference": 664.76,
-     "derniere_decision": "2026-12-18",
+     "derniere_decision": "2026-12-21",
      "dernier_changement": {
       "date": "2026-11-17",
       "signal": "ACHETER",
@@ -1202,12 +1245,12 @@
       "change": true,
       "initial": true
      },
-     "valeur": 1025.98,
-     "rendement_pct": 2.6,
-     "garder_valeur": 1025.98,
-     "garder_rendement_pct": 2.6,
-     "sharpe": 0.75,
-     "garder_sharpe": 0.75,
+     "valeur": 1027.09,
+     "rendement_pct": 2.71,
+     "garder_valeur": 1027.09,
+     "garder_rendement_pct": 2.71,
+     "sharpe": 0.77,
+     "garder_sharpe": 0.77,
      "pire_baisse_pct": -7.39,
      "garder_pire_baisse_pct": -7.39,
      "frais": 0.5,
@@ -1327,6 +1370,11 @@
        "d": "2026-12-18",
        "robot": 1025.98,
        "garder": 1025.98
+      },
+      {
+       "d": "2026-12-21",
+       "robot": 1027.09,
+       "garder": 1027.09
       }
      ],
      "decisions": [
@@ -1621,6 +1669,19 @@
        "signal": "ACHETER",
        "ancien": "ACHETER",
        "prix": 678.18,
+       "votes": [
+        1,
+        1,
+        1
+       ],
+       "change": false,
+       "initial": false
+      },
+      {
+       "date": "2026-12-21",
+       "signal": "ACHETER",
+       "ancien": "ACHETER",
+       "prix": 678.91,
        "votes": [
         1,
         1,
@@ -1669,14 +1730,14 @@
       -1,
       1,
       0,
-      1,
+      0,
       1,
       1,
       1
      ],
      "signal_depuis": "2026-11-17",
      "prix_reference": 664.76,
-     "derniere_decision": "2026-12-18",
+     "derniere_decision": "2026-12-21",
      "dernier_changement": {
       "date": "2026-11-17",
       "signal": "ACHETER",
@@ -1697,12 +1758,12 @@
       "change": true,
       "initial": true
      },
-     "valeur": 1025.98,
-     "rendement_pct": 2.6,
-     "garder_valeur": 1025.98,
-     "garder_rendement_pct": 2.6,
-     "sharpe": 0.75,
-     "garder_sharpe": 0.75,
+     "valeur": 1027.09,
+     "rendement_pct": 2.71,
+     "garder_valeur": 1027.09,
+     "garder_rendement_pct": 2.71,
+     "sharpe": 0.77,
+     "garder_sharpe": 0.77,
      "pire_baisse_pct": -7.39,
      "garder_pire_baisse_pct": -7.39,
      "frais": 0.5,
@@ -1822,6 +1883,11 @@
        "d": "2026-12-18",
        "robot": 1025.98,
        "garder": 1025.98
+      },
+      {
+       "d": "2026-12-21",
+       "robot": 1027.09,
+       "garder": 1027.09
       }
      ],
      "decisions": [
@@ -2284,6 +2350,26 @@
        ],
        "change": false,
        "initial": false
+      },
+      {
+       "date": "2026-12-21",
+       "signal": "ACHETER",
+       "ancien": "ACHETER",
+       "prix": 678.91,
+       "votes": [
+        1,
+        1,
+        1,
+        -1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+       ],
+       "change": false,
+       "initial": false
       }
      ],
      "notebook": {
@@ -2320,8 +2406,8 @@
    "version": "achat_seul",
    "nom": "S&P 500 — achat seulement",
    "achat_vente": false,
-   "prix": 727.16,
-   "derniere_cloture": "2026-12-18",
+   "prix": 732.33,
+   "derniere_cloture": "2026-12-21",
    "equipes": [
     {
      "code": "c2",
@@ -2337,7 +2423,7 @@
      ],
      "signal_depuis": "2026-12-04",
      "prix_reference": 727.0,
-     "derniere_decision": "2026-12-18",
+     "derniere_decision": "2026-12-21",
      "dernier_changement": {
       "date": "2026-12-04",
       "signal": "ACHETER",
@@ -2351,12 +2437,12 @@
       "change": true,
       "initial": false
      },
-     "valeur": 996.38,
-     "rendement_pct": -0.36,
-     "garder_valeur": 987.7,
-     "garder_rendement_pct": -1.23,
-     "sharpe": -0.13,
-     "garder_sharpe": -0.5,
+     "valeur": 1003.46,
+     "rendement_pct": 0.35,
+     "garder_valeur": 994.72,
+     "garder_rendement_pct": -0.53,
+     "sharpe": 0.17,
+     "garder_sharpe": -0.2,
      "pire_baisse_pct": -5.62,
      "garder_pire_baisse_pct": -6.79,
      "frais": 1.5,
@@ -2476,6 +2562,11 @@
        "d": "2026-12-18",
        "robot": 996.38,
        "garder": 987.7
+      },
+      {
+       "d": "2026-12-21",
+       "robot": 1003.46,
+       "garder": 994.72
       }
      ],
      "decisions": [
@@ -2777,6 +2868,19 @@
        ],
        "change": false,
        "initial": false
+      },
+      {
+       "date": "2026-12-21",
+       "signal": "ACHETER",
+       "ancien": "ACHETER",
+       "prix": 732.33,
+       "votes": [
+        0,
+        1,
+        1
+       ],
+       "change": false,
+       "initial": false
       }
      ],
      "notebook": {
@@ -2821,11 +2925,11 @@
       1,
       1,
       0,
-      0
+      1
      ],
      "signal_depuis": "2026-11-17",
      "prix_reference": 736.93,
-     "derniere_decision": "2026-12-18",
+     "derniere_decision": "2026-12-21",
      "dernier_changement": {
       "date": "2026-11-17",
       "signal": "ACHETER",
@@ -2846,12 +2950,12 @@
       "change": true,
       "initial": true
      },
-     "valeur": 987.7,
-     "rendement_pct": -1.23,
-     "garder_valeur": 987.7,
-     "garder_rendement_pct": -1.23,
-     "sharpe": -0.5,
-     "garder_sharpe": -0.5,
+     "valeur": 994.72,
+     "rendement_pct": -0.53,
+     "garder_valeur": 994.72,
+     "garder_rendement_pct": -0.53,
+     "sharpe": -0.2,
+     "garder_sharpe": -0.2,
      "pire_baisse_pct": -6.79,
      "garder_pire_baisse_pct": -6.79,
      "frais": 0.5,
@@ -2971,6 +3075,11 @@
        "d": "2026-12-18",
        "robot": 987.7,
        "garder": 987.7
+      },
+      {
+       "d": "2026-12-21",
+       "robot": 994.72,
+       "garder": 994.72
       }
      ],
      "decisions": [
@@ -3433,6 +3542,26 @@
        ],
        "change": false,
        "initial": false
+      },
+      {
+       "date": "2026-12-21",
+       "signal": "ACHETER",
+       "ancien": "ACHETER",
+       "prix": 732.33,
+       "votes": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+       ],
+       "change": false,
+       "initial": false
       }
      ],
      "notebook": {
@@ -3469,9 +3598,9 @@
    "nom": "Nasdaq — achat seulement",
    "equipe": "c2",
    "robots": 3,
-   "valeur": 1069.82,
-   "rendement_pct": 6.98,
-   "garder_rendement_pct": 2.6,
+   "valeur": 1070.97,
+   "rendement_pct": 7.1,
+   "garder_rendement_pct": 2.71,
    "avance_pct": 4.27,
    "signal": "ACHETER"
   },
@@ -3480,9 +3609,9 @@
    "nom": "S&P 500 — achat seulement",
    "equipe": "c2",
    "robots": 3,
-   "valeur": 996.38,
-   "rendement_pct": -0.36,
-   "garder_rendement_pct": -1.23,
+   "valeur": 1003.46,
+   "rendement_pct": 0.35,
+   "garder_rendement_pct": -0.53,
    "avance_pct": 0.88,
    "signal": "ACHETER"
   },
@@ -3491,9 +3620,9 @@
    "nom": "Nasdaq — achat seulement",
    "equipe": "c3",
    "robots": 10,
-   "valeur": 1025.98,
-   "rendement_pct": 2.6,
-   "garder_rendement_pct": 2.6,
+   "valeur": 1027.09,
+   "rendement_pct": 2.71,
+   "garder_rendement_pct": 2.71,
    "avance_pct": 0.0,
    "signal": "ACHETER"
   },
@@ -3502,9 +3631,9 @@
    "nom": "Nasdaq — achat et vente",
    "equipe": "c2",
    "robots": 3,
-   "valeur": 1025.98,
-   "rendement_pct": 2.6,
-   "garder_rendement_pct": 2.6,
+   "valeur": 1027.09,
+   "rendement_pct": 2.71,
+   "garder_rendement_pct": 2.71,
    "avance_pct": 0.0,
    "signal": "ACHETER"
   },
@@ -3513,9 +3642,9 @@
    "nom": "Nasdaq — achat et vente",
    "equipe": "c3",
    "robots": 10,
-   "valeur": 1025.98,
-   "rendement_pct": 2.6,
-   "garder_rendement_pct": 2.6,
+   "valeur": 1027.09,
+   "rendement_pct": 2.71,
+   "garder_rendement_pct": 2.71,
    "avance_pct": 0.0,
    "signal": "ACHETER"
   },
@@ -3524,9 +3653,9 @@
    "nom": "S&P 500 — achat seulement",
    "equipe": "c3",
    "robots": 10,
-   "valeur": 987.7,
-   "rendement_pct": -1.23,
-   "garder_rendement_pct": -1.23,
+   "valeur": 994.72,
+   "rendement_pct": -0.53,
+   "garder_rendement_pct": -0.53,
    "avance_pct": 0.0,
    "signal": "ACHETER"
   }
