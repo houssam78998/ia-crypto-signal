@@ -1,11 +1,11 @@
 {
- "genere_le": "2026-12-19 01:27 UTC",
- "donnees_jusqu_au": "2026-12-18 16:00:00",
+ "genere_le": "2026-12-22 03:24 UTC",
+ "donnees_jusqu_au": "2026-12-21 16:00:00",
  "test": {
   "debut": "2026-10-20",
   "fin": "2027-04-20",
   "capital": 1000.0,
-  "jours_ecoules": 59,
+  "jours_ecoules": 62,
   "jours_total": 182,
   "frais_aller_retour_pct": 0.05,
   "termine": false
@@ -44,19 +44,19 @@
     ],
     "change": true
    },
-   "prix_actuel": 42.645,
-   "bougie": "2026-12-18 16:00:00",
-   "prochaine_decision_jours": 0.2,
+   "prix_actuel": 42.35,
+   "bougie": "2026-12-21 16:00:00",
+   "prochaine_decision_jours": 1.0,
    "valeur": 869.32,
    "rendement_pct": -13.07,
-   "garder_valeur": 726.87,
-   "garder_rendement_pct": -27.31,
+   "garder_valeur": 721.84,
+   "garder_rendement_pct": -27.82,
    "frais": 1.42,
    "changements": 6,
    "pire_baisse_pct": -21.22,
    "garder_pire_baisse_pct": -29.66,
-   "sharpe": -2.5606196998319897,
-   "garder_sharpe": -3.5777175307760727,
+   "sharpe": -2.5299046047727805,
+   "garder_sharpe": -3.6138625780391345,
    "courbe": [
     {
      "d": "2026-10-22",
@@ -272,6 +272,11 @@
      "d": "2026-12-19",
      "robot": 869.32,
      "garder": 726.87
+    },
+    {
+     "d": "2026-12-22",
+     "robot": 869.32,
+     "garder": 721.84
     }
    ],
    "decisions": [
@@ -401,19 +406,19 @@
     ],
     "change": true
    },
-   "prix_actuel": 221.825,
-   "bougie": "2026-12-18 16:00:00",
-   "prochaine_decision_jours": 1.0,
-   "valeur": 1041.27,
-   "rendement_pct": 4.13,
-   "garder_valeur": 948.3,
-   "garder_rendement_pct": -5.17,
+   "prix_actuel": 223.875,
+   "bougie": "2026-12-21 16:00:00",
+   "prochaine_decision_jours": 3.1,
+   "valeur": 1050.89,
+   "rendement_pct": 5.09,
+   "garder_valeur": 957.06,
+   "garder_rendement_pct": -4.29,
    "frais": 0.77,
    "changements": 3,
    "pire_baisse_pct": -1.53,
    "garder_pire_baisse_pct": -8.72,
-   "sharpe": 3.4570727932807825,
-   "garder_sharpe": -2.0658581058635574,
+   "sharpe": 4.034076099314881,
+   "garder_sharpe": -1.6638897535102462,
    "courbe": [
     {
      "d": "2026-10-22",
@@ -629,6 +634,11 @@
      "d": "2026-12-19",
      "robot": 1041.27,
      "garder": 948.3
+    },
+    {
+     "d": "2026-12-22",
+     "robot": 1050.89,
+     "garder": 957.06
     }
    ],
    "decisions": [
@@ -719,19 +729,19 @@
     ],
     "change": true
    },
-   "prix_actuel": 5.446,
-   "bougie": "2026-12-18 16:00:00",
-   "prochaine_decision_jours": 0.2,
+   "prix_actuel": 5.4775,
+   "bougie": "2026-12-21 16:00:00",
+   "prochaine_decision_jours": 1.0,
    "valeur": 924.04,
    "rendement_pct": -7.6,
-   "garder_valeur": 810.43,
-   "garder_rendement_pct": -18.96,
+   "garder_valeur": 815.12,
+   "garder_rendement_pct": -18.49,
    "frais": 3.65,
    "changements": 16,
    "pire_baisse_pct": -17.92,
    "garder_pire_baisse_pct": -21.61,
-   "sharpe": -1.7967379786433066,
-   "garder_sharpe": -4.199606138682927,
+   "sharpe": -1.7754583233304078,
+   "garder_sharpe": -4.017080096252117,
    "courbe": [
     {
      "d": "2026-10-22",
@@ -947,6 +957,11 @@
      "d": "2026-12-19",
      "robot": 924.04,
      "garder": 810.43
+    },
+    {
+     "d": "2026-12-22",
+     "robot": 924.04,
+     "garder": 815.12
     }
    ],
    "decisions": [
@@ -1175,8 +1190,8 @@
   }
  ],
  "total": {
-  "valeur": 2834.63,
-  "garder_valeur": 2485.6,
+  "valeur": 2844.25,
+  "garder_valeur": 2494.02,
   "capital": 3000.0
  },
  "verdict": {
