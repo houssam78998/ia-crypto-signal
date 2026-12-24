@@ -1,12 +1,12 @@
 {
- "genere_le": "2026-12-23 11:40 UTC",
- "donnees_jusqu_au": "2026-12-23 08:00:00",
- "prochaine_mise_a_jour": "2026-12-24 04:30:00",
+ "genere_le": "2026-12-24 11:44 UTC",
+ "donnees_jusqu_au": "2026-12-24 08:00:00",
+ "prochaine_mise_a_jour": "2026-12-25 04:30:00",
  "test": {
   "debut": "2026-10-21",
   "fin": "2027-04-21",
   "capital": 1000.0,
-  "jours_ecoules": 63,
+  "jours_ecoules": 64,
   "jours_total": 182,
   "frais_pct": 0.15,
   "termine": false
@@ -18,16 +18,16 @@
    "long_only": true,
    "commence": true,
    "capital": 1000.0,
-   "valeur": 974.36,
-   "rendement_pct": -2.56,
-   "garder_valeur": 563.81,
-   "garder_rendement_pct": -43.62,
-   "sharpe": -1.38,
-   "garder_sharpe": -5.45,
+   "valeur": 977.18,
+   "rendement_pct": -2.28,
+   "garder_valeur": 577.59,
+   "garder_rendement_pct": -42.24,
+   "sharpe": -1.21,
+   "garder_sharpe": -5.13,
    "pire_baisse_pct": -3.69,
    "garder_pire_baisse_pct": -47.44,
-   "frais": 8.26,
-   "changements": 28,
+   "frais": 8.54,
+   "changements": 29,
    "courbe": [
     {
      "d": "2026-10-21",
@@ -338,6 +338,11 @@
      "d": "2026-12-23",
      "robot": 974.36,
      "garder": 563.81
+    },
+    {
+     "d": "2026-12-24",
+     "robot": 977.18,
+     "garder": 577.59
     }
    ],
    "marches": [
@@ -369,13 +374,13 @@
       ],
       "change": true
      },
-     "derniere_decision": "2026-12-23 00:00:00",
-     "prix_actuel": 0.7748,
+     "derniere_decision": "2026-12-24 00:00:00",
+     "prix_actuel": 0.7901,
      "part": 200.0,
      "valeur": 186.98,
      "rendement_pct": -6.51,
-     "garder_valeur": 116.13,
-     "garder_rendement_pct": -41.94,
+     "garder_valeur": 118.42,
+     "garder_rendement_pct": -40.79,
      "frais": 2.35,
      "changements": 8,
      "backtest": {
@@ -387,20 +392,6 @@
      },
      "appris": "Achète 78 % du temps quand la tendance monte, seulement 25 à 27 % sinon.",
      "decisions": [
-      {
-       "date": "2026-10-25 00:00:00",
-       "fin": "2026-10-25 04:00:00",
-       "initial": false,
-       "signal": "DEHORS",
-       "ancien": "DEHORS",
-       "prix": 1.3112,
-       "votes": [
-        0,
-        0,
-        0
-       ],
-       "change": false
-      },
       {
        "date": "2026-10-26 00:00:00",
        "fin": "2026-10-26 04:00:00",
@@ -1226,6 +1217,20 @@
         0
        ],
        "change": false
+      },
+      {
+       "date": "2026-12-24 00:00:00",
+       "fin": "2026-12-24 04:00:00",
+       "initial": false,
+       "signal": "DEHORS",
+       "ancien": "DEHORS",
+       "prix": 0.7793,
+       "votes": [
+        0,
+        0,
+        0
+       ],
+       "change": false
       }
      ]
     },
@@ -1257,13 +1262,13 @@
       ],
       "change": true
      },
-     "derniere_decision": "2026-12-23 00:00:00",
-     "prix_actuel": 0.1135,
+     "derniere_decision": "2026-12-24 00:00:00",
+     "prix_actuel": 0.1163,
      "part": 200.0,
      "valeur": 212.31,
      "rendement_pct": 6.16,
-     "garder_valeur": 124.88,
-     "garder_rendement_pct": -37.56,
+     "garder_valeur": 127.96,
+     "garder_rendement_pct": -36.02,
      "frais": 3.0,
      "changements": 10,
      "backtest": {
@@ -1275,20 +1280,6 @@
      },
      "appris": "Achète 71 % du temps quand la tendance monte, 20 % quand elle baisse.",
      "decisions": [
-      {
-       "date": "2026-10-25 00:00:00",
-       "fin": "2026-10-25 04:00:00",
-       "initial": false,
-       "signal": "DEHORS",
-       "ancien": "DEHORS",
-       "prix": 0.1717,
-       "votes": [
-        0,
-        0,
-        1
-       ],
-       "change": false
-      },
       {
        "date": "2026-10-26 00:00:00",
        "fin": "2026-10-26 04:00:00",
@@ -2114,6 +2105,20 @@
         0
        ],
        "change": false
+      },
+      {
+       "date": "2026-12-24 00:00:00",
+       "fin": "2026-12-24 04:00:00",
+       "initial": false,
+       "signal": "DEHORS",
+       "ancien": "DEHORS",
+       "prix": 0.1144,
+       "votes": [
+        0,
+        0,
+        0
+       ],
+       "change": false
       }
      ]
     },
@@ -2126,7 +2131,7 @@
      "votes": [
       0,
       0,
-      1
+      0
      ],
      "signal_depuis": "2026-12-16 00:00:00",
      "signal_depuis_fin": "2026-12-16 04:00:00",
@@ -2145,13 +2150,13 @@
       ],
       "change": true
      },
-     "derniere_decision": "2026-12-23 00:00:00",
-     "prix_actuel": 59.22,
+     "derniere_decision": "2026-12-24 00:00:00",
+     "prix_actuel": 59.78,
      "part": 200.0,
      "valeur": 193.41,
      "rendement_pct": -3.3,
-     "garder_valeur": 111.72,
-     "garder_rendement_pct": -44.14,
+     "garder_valeur": 112.77,
+     "garder_rendement_pct": -43.61,
      "frais": 0.59,
      "changements": 2,
      "backtest": {
@@ -2163,20 +2168,6 @@
      },
      "appris": "Achète presque toujours (98 %) quand la tendance monte, 14 % quand elle baisse.",
      "decisions": [
-      {
-       "date": "2026-10-25 00:00:00",
-       "fin": "2026-10-25 04:00:00",
-       "initial": false,
-       "signal": "DEHORS",
-       "ancien": "DEHORS",
-       "prix": 102.43,
-       "votes": [
-        0,
-        0,
-        0
-       ],
-       "change": false
-      },
       {
        "date": "2026-10-26 00:00:00",
        "fin": "2026-10-26 04:00:00",
@@ -3002,6 +2993,20 @@
         1
        ],
        "change": false
+      },
+      {
+       "date": "2026-12-24 00:00:00",
+       "fin": "2026-12-24 04:00:00",
+       "initial": false,
+       "signal": "DEHORS",
+       "ancien": "DEHORS",
+       "prix": 59.11,
+       "votes": [
+        0,
+        0,
+        0
+       ],
+       "change": false
       }
      ]
     },
@@ -3033,13 +3038,13 @@
       ],
       "change": true
      },
-     "derniere_decision": "2026-12-23 00:00:00",
-     "prix_actuel": 0.543,
+     "derniere_decision": "2026-12-24 00:00:00",
+     "prix_actuel": 0.562,
      "part": 200.0,
      "valeur": 191.14,
      "rendement_pct": -4.43,
-     "garder_valeur": 93.24,
-     "garder_rendement_pct": -53.38,
+     "garder_valeur": 96.5,
+     "garder_rendement_pct": -51.75,
      "frais": 1.73,
      "changements": 6,
      "backtest": {
@@ -3051,20 +3056,6 @@
      },
      "appris": "Très prudent : 45 % du temps acheté en tendance haussière, presque jamais en baisse (8 %).",
      "decisions": [
-      {
-       "date": "2026-10-25 00:00:00",
-       "fin": "2026-10-25 04:00:00",
-       "initial": false,
-       "signal": "DEHORS",
-       "ancien": "ACHETER",
-       "prix": 1.041,
-       "votes": [
-        1,
-        0,
-        0
-       ],
-       "change": true
-      },
       {
        "date": "2026-10-26 00:00:00",
        "fin": "2026-10-26 04:00:00",
@@ -3890,6 +3881,20 @@
         0
        ],
        "change": false
+      },
+      {
+       "date": "2026-12-24 00:00:00",
+       "fin": "2026-12-24 04:00:00",
+       "initial": false,
+       "signal": "DEHORS",
+       "ancien": "DEHORS",
+       "prix": 0.557,
+       "votes": [
+        0,
+        0,
+        0
+       ],
+       "change": false
       }
      ]
     },
@@ -3897,39 +3902,39 @@
      "code": "AVAXUSDT",
      "nom": "AVAX",
      "commence": true,
-     "signal": "DEHORS",
+     "signal": "ACHETER",
      "apercu": null,
      "votes": [
       0,
-      0,
-      0
+      1,
+      1
      ],
-     "signal_depuis": "2026-11-13 00:00:00",
-     "signal_depuis_fin": "2026-11-13 04:00:00",
-     "prix_reference": 8.069,
+     "signal_depuis": "2026-12-24 00:00:00",
+     "signal_depuis_fin": "2026-12-24 04:00:00",
+     "prix_reference": 5.829,
      "dernier_changement": {
-      "date": "2026-11-13 00:00:00",
-      "fin": "2026-11-13 04:00:00",
+      "date": "2026-12-24 00:00:00",
+      "fin": "2026-12-24 04:00:00",
       "initial": false,
-      "signal": "DEHORS",
-      "ancien": "ACHETER",
-      "prix": 8.069,
+      "signal": "ACHETER",
+      "ancien": "DEHORS",
+      "prix": 5.829,
       "votes": [
        0,
-       0,
-       0
+       1,
+       1
       ],
       "change": true
      },
-     "derniere_decision": "2026-12-23 00:00:00",
-     "prix_actuel": 5.725,
+     "derniere_decision": "2026-12-24 00:00:00",
+     "prix_actuel": 5.924,
      "part": 200.0,
-     "valeur": 190.52,
-     "rendement_pct": -4.74,
-     "garder_valeur": 117.84,
-     "garder_rendement_pct": -41.08,
-     "frais": 0.59,
-     "changements": 2,
+     "valeur": 193.34,
+     "rendement_pct": -3.33,
+     "garder_valeur": 121.94,
+     "garder_rendement_pct": -39.03,
+     "frais": 0.87,
+     "changements": 3,
      "backtest": {
       "robot": 6.6,
       "garder": -38.8,
@@ -3939,20 +3944,6 @@
      },
      "appris": "Achète 66 % du temps en tendance haussière, presque jamais en baisse (5 %).",
      "decisions": [
-      {
-       "date": "2026-10-25 00:00:00",
-       "fin": "2026-10-25 04:00:00",
-       "initial": false,
-       "signal": "DEHORS",
-       "ancien": "DEHORS",
-       "prix": 8.97,
-       "votes": [
-        0,
-        0,
-        0
-       ],
-       "change": false
-      },
       {
        "date": "2026-10-26 00:00:00",
        "fin": "2026-10-26 04:00:00",
@@ -4778,6 +4769,20 @@
         0
        ],
        "change": false
+      },
+      {
+       "date": "2026-12-24 00:00:00",
+       "fin": "2026-12-24 04:00:00",
+       "initial": false,
+       "signal": "ACHETER",
+       "ancien": "DEHORS",
+       "prix": 5.829,
+       "votes": [
+        0,
+        1,
+        1
+       ],
+       "change": true
       }
      ]
     }
@@ -4807,12 +4812,12 @@
    "long_only": false,
    "commence": true,
    "capital": 1000.0,
-   "valeur": 1381.52,
-   "rendement_pct": 38.15,
-   "garder_valeur": 584.6,
-   "garder_rendement_pct": -41.54,
-   "sharpe": 5.11,
-   "garder_sharpe": -4.86,
+   "valeur": 1363.36,
+   "rendement_pct": 36.34,
+   "garder_valeur": 595.32,
+   "garder_rendement_pct": -40.47,
+   "sharpe": 4.84,
+   "garder_sharpe": -4.63,
    "pire_baisse_pct": -9.74,
    "garder_pire_baisse_pct": -47.16,
    "frais": 14.22,
@@ -5127,6 +5132,11 @@
      "d": "2026-12-23",
      "robot": 1381.52,
      "garder": 584.6
+    },
+    {
+     "d": "2026-12-24",
+     "robot": 1363.36,
+     "garder": 595.32
     }
    ],
    "marches": [
@@ -5158,13 +5168,13 @@
       ],
       "change": true
      },
-     "derniere_decision": "2026-12-23 00:00:00",
-     "prix_actuel": 1528.12,
+     "derniere_decision": "2026-12-24 00:00:00",
+     "prix_actuel": 1554.06,
      "part": 125.0,
-     "valeur": 143.73,
-     "rendement_pct": 14.98,
-     "garder_valeur": 78.03,
-     "garder_rendement_pct": -37.58,
+     "valeur": 146.17,
+     "rendement_pct": 16.94,
+     "garder_valeur": 79.35,
+     "garder_rendement_pct": -36.52,
      "frais": 2.39,
      "changements": 7,
      "backtest": {
@@ -5176,20 +5186,6 @@
      },
      "appris": "Surtout acheteur : 100 % en hausse, 87 % sans tendance ; vend à moitié en baisse.",
      "decisions": [
-      {
-       "date": "2026-10-25 00:00:00",
-       "fin": "2026-10-25 04:00:00",
-       "initial": false,
-       "signal": "VENDRE",
-       "ancien": "VENDRE",
-       "prix": 2362.8,
-       "votes": [
-        -1,
-        -1,
-        -1
-       ],
-       "change": false
-      },
       {
        "date": "2026-10-26 00:00:00",
        "fin": "2026-10-26 04:00:00",
@@ -6015,6 +6011,20 @@
         1
        ],
        "change": false
+      },
+      {
+       "date": "2026-12-24 00:00:00",
+       "fin": "2026-12-24 04:00:00",
+       "initial": false,
+       "signal": "ACHETER",
+       "ancien": "ACHETER",
+       "prix": 1529.91,
+       "votes": [
+        1,
+        1,
+        1
+       ],
+       "change": false
       }
      ]
     },
@@ -6046,13 +6056,13 @@
       ],
       "change": true
      },
-     "derniere_decision": "2026-12-23 00:00:00",
-     "prix_actuel": 0.7748,
+     "derniere_decision": "2026-12-24 00:00:00",
+     "prix_actuel": 0.7901,
      "part": 125.0,
-     "valeur": 182.79,
-     "rendement_pct": 46.23,
-     "garder_valeur": 72.58,
-     "garder_rendement_pct": -41.94,
+     "valeur": 178.87,
+     "rendement_pct": 43.1,
+     "garder_valeur": 74.01,
+     "garder_rendement_pct": -40.79,
      "frais": 3.16,
      "changements": 10,
      "backtest": {
@@ -6064,20 +6074,6 @@
      },
      "appris": "Achète en hausse (76 %), vend 77 % du temps sinon.",
      "decisions": [
-      {
-       "date": "2026-10-25 00:00:00",
-       "fin": "2026-10-25 04:00:00",
-       "initial": false,
-       "signal": "VENDRE",
-       "ancien": "VENDRE",
-       "prix": 1.3112,
-       "votes": [
-        -1,
-        -1,
-        -1
-       ],
-       "change": false
-      },
       {
        "date": "2026-10-26 00:00:00",
        "fin": "2026-10-26 04:00:00",
@@ -6903,6 +6899,20 @@
         -1
        ],
        "change": false
+      },
+      {
+       "date": "2026-12-24 00:00:00",
+       "fin": "2026-12-24 04:00:00",
+       "initial": false,
+       "signal": "VENDRE",
+       "ancien": "VENDRE",
+       "prix": 0.7793,
+       "votes": [
+        -1,
+        -1,
+        -1
+       ],
+       "change": false
       }
      ]
     },
@@ -6934,13 +6944,13 @@
       ],
       "change": true
      },
-     "derniere_decision": "2026-12-23 00:00:00",
-     "prix_actuel": 0.1274,
+     "derniere_decision": "2026-12-24 00:00:00",
+     "prix_actuel": 0.129,
      "part": 125.0,
-     "valeur": 201.48,
-     "rendement_pct": 61.19,
-     "garder_valeur": 71.27,
-     "garder_rendement_pct": -42.98,
+     "valeur": 198.86,
+     "rendement_pct": 59.09,
+     "garder_valeur": 72.17,
+     "garder_rendement_pct": -42.27,
      "frais": 1.87,
      "changements": 5,
      "backtest": {
@@ -6952,20 +6962,6 @@
      },
      "appris": "Suit la tendance : achète 94 % en hausse, vend 87 % en baisse.",
      "decisions": [
-      {
-       "date": "2026-10-25 00:00:00",
-       "fin": "2026-10-25 04:00:00",
-       "initial": false,
-       "signal": "VENDRE",
-       "ancien": "VENDRE",
-       "prix": 0.208,
-       "votes": [
-        -1,
-        -1,
-        -1
-       ],
-       "change": false
-      },
       {
        "date": "2026-10-26 00:00:00",
        "fin": "2026-10-26 04:00:00",
@@ -7791,6 +7787,20 @@
         -1
        ],
        "change": false
+      },
+      {
+       "date": "2026-12-24 00:00:00",
+       "fin": "2026-12-24 04:00:00",
+       "initial": false,
+       "signal": "VENDRE",
+       "ancien": "VENDRE",
+       "prix": 0.1277,
+       "votes": [
+        -1,
+        -1,
+        -1
+       ],
+       "change": false
       }
      ]
     },
@@ -7801,8 +7811,8 @@
      "signal": "VENDRE",
      "apercu": null,
      "votes": [
-      -1,
       0,
+      -1,
       -1
      ],
      "signal_depuis": "2026-12-23 00:00:00",
@@ -7822,13 +7832,13 @@
       ],
       "change": true
      },
-     "derniere_decision": "2026-12-23 00:00:00",
-     "prix_actuel": 0.04962,
+     "derniere_decision": "2026-12-24 00:00:00",
+     "prix_actuel": 0.05015,
      "part": 125.0,
-     "valeur": 175.04,
-     "rendement_pct": 40.03,
-     "garder_valeur": 76.0,
-     "garder_rendement_pct": -39.2,
+     "valeur": 173.15,
+     "rendement_pct": 38.52,
+     "garder_valeur": 76.81,
+     "garder_rendement_pct": -38.55,
      "frais": 1.77,
      "changements": 6,
      "backtest": {
@@ -7840,20 +7850,6 @@
      },
      "appris": "Suit la tendance : achète 94 % en hausse, vend 89 % en baisse.",
      "decisions": [
-      {
-       "date": "2026-10-25 00:00:00",
-       "fin": "2026-10-25 04:00:00",
-       "initial": false,
-       "signal": "VENDRE",
-       "ancien": "VENDRE",
-       "prix": 0.07787,
-       "votes": [
-        0,
-        -1,
-        -1
-       ],
-       "change": false
-      },
       {
        "date": "2026-10-26 00:00:00",
        "fin": "2026-10-26 04:00:00",
@@ -8679,6 +8675,20 @@
         -1
        ],
        "change": true
+      },
+      {
+       "date": "2026-12-24 00:00:00",
+       "fin": "2026-12-24 04:00:00",
+       "initial": false,
+       "signal": "VENDRE",
+       "ancien": "VENDRE",
+       "prix": 0.04994,
+       "votes": [
+        0,
+        -1,
+        -1
+       ],
+       "change": false
       }
      ]
     },
@@ -8710,13 +8720,13 @@
       ],
       "change": true
      },
-     "derniere_decision": "2026-12-23 00:00:00",
-     "prix_actuel": 59.22,
+     "derniere_decision": "2026-12-24 00:00:00",
+     "prix_actuel": 59.78,
      "part": 125.0,
-     "valeur": 163.73,
-     "rendement_pct": 30.98,
-     "garder_valeur": 69.82,
-     "garder_rendement_pct": -44.14,
+     "valeur": 161.98,
+     "rendement_pct": 29.58,
+     "garder_valeur": 70.48,
+     "garder_rendement_pct": -43.61,
      "frais": 1.25,
      "changements": 4,
      "backtest": {
@@ -8728,20 +8738,6 @@
      },
      "appris": "Suit la tendance : achète 92 % en hausse, vend 91 % en baisse.",
      "decisions": [
-      {
-       "date": "2026-10-25 00:00:00",
-       "fin": "2026-10-25 04:00:00",
-       "initial": false,
-       "signal": "VENDRE",
-       "ancien": "VENDRE",
-       "prix": 102.43,
-       "votes": [
-        -1,
-        -1,
-        -1
-       ],
-       "change": false
-      },
       {
        "date": "2026-10-26 00:00:00",
        "fin": "2026-10-26 04:00:00",
@@ -9567,6 +9563,20 @@
         -1
        ],
        "change": false
+      },
+      {
+       "date": "2026-12-24 00:00:00",
+       "fin": "2026-12-24 04:00:00",
+       "initial": false,
+       "signal": "VENDRE",
+       "ancien": "VENDRE",
+       "prix": 59.11,
+       "votes": [
+        -1,
+        -1,
+        -1
+       ],
+       "change": false
       }
      ]
     },
@@ -9598,13 +9608,13 @@
       ],
       "change": true
      },
-     "derniere_decision": "2026-12-23 00:00:00",
-     "prix_actuel": 41.86,
+     "derniere_decision": "2026-12-24 00:00:00",
+     "prix_actuel": 42.35,
      "part": 125.0,
-     "valeur": 164.64,
-     "rendement_pct": 31.71,
-     "garder_valeur": 84.98,
-     "garder_rendement_pct": -32.01,
+     "valeur": 163.65,
+     "rendement_pct": 30.92,
+     "garder_valeur": 85.98,
+     "garder_rendement_pct": -31.22,
      "frais": 0.19,
      "changements": 1,
      "backtest": {
@@ -9616,20 +9626,6 @@
      },
      "appris": "Surtout vendeur : vend 97 % en baisse, 89 % sans tendance, et encore 43 % en hausse.",
      "decisions": [
-      {
-       "date": "2026-10-25 00:00:00",
-       "fin": "2026-10-25 04:00:00",
-       "initial": false,
-       "signal": "VENDRE",
-       "ancien": "VENDRE",
-       "prix": 57.0,
-       "votes": [
-        -1,
-        -1,
-        -1
-       ],
-       "change": false
-      },
       {
        "date": "2026-10-26 00:00:00",
        "fin": "2026-10-26 04:00:00",
@@ -10455,6 +10451,20 @@
         -1
        ],
        "change": false
+      },
+      {
+       "date": "2026-12-24 00:00:00",
+       "fin": "2026-12-24 04:00:00",
+       "initial": false,
+       "signal": "VENDRE",
+       "ancien": "VENDRE",
+       "prix": 42.2,
+       "votes": [
+        -1,
+        -1,
+        -1
+       ],
+       "change": false
       }
      ]
     },
@@ -10486,13 +10496,13 @@
       ],
       "change": true
      },
-     "derniere_decision": "2026-12-23 00:00:00",
-     "prix_actuel": 0.543,
+     "derniere_decision": "2026-12-24 00:00:00",
+     "prix_actuel": 0.562,
      "part": 125.0,
-     "valeur": 177.31,
-     "rendement_pct": 41.84,
-     "garder_valeur": 58.27,
-     "garder_rendement_pct": -53.38,
+     "valeur": 171.19,
+     "rendement_pct": 36.95,
+     "garder_valeur": 60.31,
+     "garder_rendement_pct": -51.75,
      "frais": 2.58,
      "changements": 7,
      "backtest": {
@@ -10504,20 +10514,6 @@
      },
      "appris": "Surtout vendeur : vend 93 % en baisse, 78 % sans tendance ; achète 62 % en hausse.",
      "decisions": [
-      {
-       "date": "2026-10-25 00:00:00",
-       "fin": "2026-10-25 04:00:00",
-       "initial": false,
-       "signal": "VENDRE",
-       "ancien": "ACHETER",
-       "prix": 1.041,
-       "votes": [
-        -1,
-        -1,
-        -1
-       ],
-       "change": true
-      },
       {
        "date": "2026-10-26 00:00:00",
        "fin": "2026-10-26 04:00:00",
@@ -11343,6 +11339,20 @@
         -1
        ],
        "change": false
+      },
+      {
+       "date": "2026-12-24 00:00:00",
+       "fin": "2026-12-24 04:00:00",
+       "initial": false,
+       "signal": "VENDRE",
+       "ancien": "VENDRE",
+       "prix": 0.557,
+       "votes": [
+        -1,
+        -1,
+        -1
+       ],
+       "change": false
       }
      ]
     },
@@ -11374,13 +11384,13 @@
       ],
       "change": true
      },
-     "derniere_decision": "2026-12-23 00:00:00",
-     "prix_actuel": 5.725,
+     "derniere_decision": "2026-12-24 00:00:00",
+     "prix_actuel": 5.924,
      "part": 125.0,
-     "valeur": 172.8,
-     "rendement_pct": 38.24,
-     "garder_valeur": 73.65,
-     "garder_rendement_pct": -41.08,
+     "valeur": 169.49,
+     "rendement_pct": 35.6,
+     "garder_valeur": 76.21,
+     "garder_rendement_pct": -39.03,
      "frais": 1.01,
      "changements": 3,
      "backtest": {
@@ -11392,20 +11402,6 @@
      },
      "appris": "Surtout vendeur : vend 99 % en baisse, 89 % sans tendance ; achète 68 % en hausse.",
      "decisions": [
-      {
-       "date": "2026-10-25 00:00:00",
-       "fin": "2026-10-25 04:00:00",
-       "initial": false,
-       "signal": "VENDRE",
-       "ancien": "VENDRE",
-       "prix": 8.97,
-       "votes": [
-        -1,
-        -1,
-        -1
-       ],
-       "change": false
-      },
       {
        "date": "2026-10-26 00:00:00",
        "fin": "2026-10-26 04:00:00",
@@ -12225,6 +12221,20 @@
        "signal": "VENDRE",
        "ancien": "VENDRE",
        "prix": 5.677,
+       "votes": [
+        -1,
+        -1,
+        -1
+       ],
+       "change": false
+      },
+      {
+       "date": "2026-12-24 00:00:00",
+       "fin": "2026-12-24 04:00:00",
+       "initial": false,
+       "signal": "VENDRE",
+       "ancien": "VENDRE",
+       "prix": 5.829,
        "votes": [
         -1,
         -1,
