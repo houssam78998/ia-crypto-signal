@@ -9,15 +9,15 @@
  },
  "portefeuilles": {
   "QQQ_achat_seul:c2": {
-   "dernier_traite": "2026-12-22",
+   "dernier_traite": "2026-12-23",
    "commence": true,
    "position": 1,
-   "robot": 1.058194287057485,
-   "garder": 1.0148324536447555,
+   "robot": 1.0698519185497928,
+   "garder": 1.0260123881007637,
    "frais": 0.49975,
    "changements": 1,
    "votes": [
-    0,
+    1,
     1,
     1
    ],
@@ -348,6 +348,19 @@
      ],
      "change": false,
      "initial": false
+    },
+    {
+     "date": "2026-12-23",
+     "signal": "ACHETER",
+     "ancien": "ACHETER",
+     "prix": 678.2,
+     "votes": [
+      1,
+      1,
+      1
+     ],
+     "change": false,
+     "initial": false
     }
    ],
    "courbe": [
@@ -475,28 +488,33 @@
      "d": "2026-12-22",
      "robot": 1058.19,
      "garder": 1014.83
+    },
+    {
+     "d": "2026-12-23",
+     "robot": 1069.85,
+     "garder": 1026.01
     }
    ]
   },
   "QQQ_achat_seul:c3": {
-   "dernier_traite": "2026-12-22",
+   "dernier_traite": "2026-12-23",
    "commence": true,
    "position": 1,
-   "robot": 1.0148324536447555,
-   "garder": 1.0148324536447555,
+   "robot": 1.0260123881007637,
+   "garder": 1.0260123881007637,
    "frais": 0.49975,
    "changements": 1,
    "votes": [
+    1,
+    1,
+    1,
+    0,
+    1,
     0,
     1,
     1,
     0,
-    1,
-    1,
-    1,
-    1,
-    1,
-    0
+    1
    ],
    "signal_depuis": "2026-11-17",
    "prix_reference": 664.76,
@@ -1000,6 +1018,26 @@
      ],
      "change": false,
      "initial": false
+    },
+    {
+     "date": "2026-12-23",
+     "signal": "ACHETER",
+     "ancien": "ACHETER",
+     "prix": 678.2,
+     "votes": [
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1
+     ],
+     "change": false,
+     "initial": false
     }
    ],
    "courbe": [
@@ -1127,24 +1165,29 @@
      "d": "2026-12-22",
      "robot": 1014.83,
      "garder": 1014.83
+    },
+    {
+     "d": "2026-12-23",
+     "robot": 1026.01,
+     "garder": 1026.01
     }
    ]
   },
   "QQQ_achat_vente:c2": {
-   "dernier_traite": "2026-12-22",
+   "dernier_traite": "2026-12-23",
    "commence": true,
-   "position": 1,
-   "robot": 1.0148324536447555,
-   "garder": 1.0148324536447555,
-   "frais": 0.49975,
-   "changements": 1,
+   "position": -1,
+   "robot": 1.024986375712663,
+   "garder": 1.0260123881007637,
+   "frais": 1.524736375712663,
+   "changements": 2,
    "votes": [
-    1,
-    1,
-    1
+    0,
+    -1,
+    -1
    ],
-   "signal_depuis": "2026-11-17",
-   "prix_reference": 664.76,
+   "signal_depuis": "2026-12-23",
+   "prix_reference": 678.2,
    "decisions": [
     {
      "date": "2026-11-17",
@@ -1470,6 +1513,19 @@
      ],
      "change": false,
      "initial": false
+    },
+    {
+     "date": "2026-12-23",
+     "signal": "VENDRE",
+     "ancien": "ACHETER",
+     "prix": 678.2,
+     "votes": [
+      0,
+      -1,
+      -1
+     ],
+     "change": true,
+     "initial": false
     }
    ],
    "courbe": [
@@ -1597,31 +1653,36 @@
      "d": "2026-12-22",
      "robot": 1014.83,
      "garder": 1014.83
+    },
+    {
+     "d": "2026-12-23",
+     "robot": 1024.99,
+     "garder": 1026.01
     }
    ]
   },
   "QQQ_achat_vente:c3": {
-   "dernier_traite": "2026-12-22",
+   "dernier_traite": "2026-12-23",
    "commence": true,
-   "position": 1,
-   "robot": 1.0148324536447555,
-   "garder": 1.0148324536447555,
-   "frais": 0.49975,
-   "changements": 1,
+   "position": 0,
+   "robot": 1.0254993819067133,
+   "garder": 1.0260123881007637,
+   "frais": 1.0124996909533568,
+   "changements": 2,
    "votes": [
-    1,
-    1,
-    1,
+    0,
     -1,
-    1,
     -1,
+    -1,
+    -1,
+    0,
     0,
     1,
     1,
-    1
+    -1
    ],
-   "signal_depuis": "2026-11-17",
-   "prix_reference": 664.76,
+   "signal_depuis": "2026-12-23",
+   "prix_reference": 678.2,
    "decisions": [
     {
      "date": "2026-11-17",
@@ -2122,6 +2183,26 @@
      ],
      "change": false,
      "initial": false
+    },
+    {
+     "date": "2026-12-23",
+     "signal": "DEHORS",
+     "ancien": "ACHETER",
+     "prix": 678.2,
+     "votes": [
+      0,
+      -1,
+      -1,
+      -1,
+      -1,
+      0,
+      0,
+      1,
+      1,
+      -1
+     ],
+     "change": true,
+     "initial": false
     }
    ],
    "courbe": [
@@ -2249,19 +2330,24 @@
      "d": "2026-12-22",
      "robot": 1014.83,
      "garder": 1014.83
+    },
+    {
+     "d": "2026-12-23",
+     "robot": 1025.5,
+     "garder": 1026.01
     }
    ]
   },
   "SPY_achat_seul:c2": {
-   "dernier_traite": "2026-12-22",
+   "dernier_traite": "2026-12-23",
    "commence": true,
    "position": 1,
-   "robot": 0.9985998762245007,
-   "garder": 0.989898263719357,
+   "robot": 1.0077804508433215,
+   "garder": 0.9989988405284348,
    "frais": 1.4956815062204987,
    "changements": 3,
    "votes": [
-    1,
+    0,
     1,
     1
    ],
@@ -2592,6 +2678,19 @@
      ],
      "change": false,
      "initial": false
+    },
+    {
+     "date": "2026-12-23",
+     "signal": "ACHETER",
+     "ancien": "ACHETER",
+     "prix": 735.48,
+     "votes": [
+      0,
+      1,
+      1
+     ],
+     "change": false,
+     "initial": false
     }
    ],
    "courbe": [
@@ -2719,19 +2818,24 @@
      "d": "2026-12-22",
      "robot": 998.6,
      "garder": 989.9
+    },
+    {
+     "d": "2026-12-23",
+     "robot": 1007.78,
+     "garder": 999.0
     }
    ]
   },
   "SPY_achat_seul:c3": {
-   "dernier_traite": "2026-12-22",
+   "dernier_traite": "2026-12-23",
    "commence": true,
    "position": 1,
-   "robot": 0.989898263719357,
-   "garder": 0.989898263719357,
+   "robot": 0.9989988405284348,
+   "garder": 0.9989988405284348,
    "frais": 0.49975,
    "changements": 1,
    "votes": [
-    1,
+    0,
     1,
     1,
     1,
@@ -3244,6 +3348,26 @@
      ],
      "change": false,
      "initial": false
+    },
+    {
+     "date": "2026-12-23",
+     "signal": "ACHETER",
+     "ancien": "ACHETER",
+     "prix": 735.48,
+     "votes": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1
+     ],
+     "change": false,
+     "initial": false
     }
    ],
    "courbe": [
@@ -3371,6 +3495,11 @@
      "d": "2026-12-22",
      "robot": 989.9,
      "garder": 989.9
+    },
+    {
+     "d": "2026-12-23",
+     "robot": 999.0,
+     "garder": 999.0
     }
    ]
   }
