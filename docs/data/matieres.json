@@ -1,11 +1,11 @@
 {
- "genere_le": "2026-12-25 02:40 UTC",
+ "genere_le": "2026-12-26 02:28 UTC",
  "donnees_jusqu_au": "2026-12-24 16:00:00",
  "test": {
   "debut": "2026-10-20",
   "fin": "2027-04-20",
   "capital": 1000.0,
-  "jours_ecoules": 65,
+  "jours_ecoules": 66,
   "jours_total": 182,
   "frais_aller_retour_pct": 0.05,
   "termine": false
@@ -55,8 +55,8 @@
    "changements": 6,
    "pire_baisse_pct": -21.22,
    "garder_pire_baisse_pct": -29.66,
-   "sharpe": -2.443993617565892,
-   "garder_sharpe": -3.3167216488314804,
+   "sharpe": -2.417244447564259,
+   "garder_sharpe": -3.2797249282946583,
    "courbe": [
     {
      "d": "2026-10-22",
@@ -292,6 +292,11 @@
      "d": "2026-12-25",
      "robot": 869.32,
      "garder": 728.49
+    },
+    {
+     "d": "2026-12-26",
+     "robot": 869.32,
+     "garder": 728.49
     }
    ],
    "decisions": [
@@ -432,8 +437,8 @@
    "changements": 3,
    "pire_baisse_pct": -1.53,
    "garder_pire_baisse_pct": -8.72,
-   "sharpe": 4.696461685256368,
-   "garder_sharpe": -1.0844779822279045,
+   "sharpe": 4.641910464248786,
+   "garder_sharpe": -1.072825690026596,
    "courbe": [
     {
      "d": "2026-10-22",
@@ -669,6 +674,11 @@
      "d": "2026-12-25",
      "robot": 1065.33,
      "garder": 970.2
+    },
+    {
+     "d": "2026-12-26",
+     "robot": 1065.33,
+     "garder": 970.2
     }
    ],
    "decisions": [
@@ -770,8 +780,8 @@
    "changements": 16,
    "pire_baisse_pct": -17.92,
    "garder_pire_baisse_pct": -21.61,
-   "sharpe": -1.715887133152136,
-   "garder_sharpe": -3.6806094566815934,
+   "sharpe": -1.6973239179318187,
+   "garder_sharpe": -3.6391629185315595,
    "courbe": [
     {
      "d": "2026-10-22",
@@ -1005,6 +1015,11 @@
     },
     {
      "d": "2026-12-25",
+     "robot": 924.04,
+     "garder": 821.22
+    },
+    {
+     "d": "2026-12-26",
      "robot": 924.04,
      "garder": 821.22
     }
