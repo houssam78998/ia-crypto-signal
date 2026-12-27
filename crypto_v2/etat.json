@@ -325,6 +325,11 @@
     "d": "2026-12-26",
     "robot": 972.72,
     "garder": 571.8
+   },
+   {
+    "d": "2026-12-27",
+    "robot": 973.81,
+    "garder": 574.04
    }
   ],
   "achat_vente": [
@@ -652,6 +657,11 @@
     "d": "2026-12-26",
     "robot": 1376.54,
     "garder": 589.83
+   },
+   {
+    "d": "2026-12-27",
+    "robot": 1377.93,
+    "garder": 591.59
    }
   ]
  },
@@ -671,11 +681,11 @@
   "achat_vente:AVAXUSDT": 0.91
  },
  "achat_seul:XRPUSDT": {
-  "dernier_traite": "2026-12-26 04:00:00",
-  "derniere_decision": "2026-12-26 00:00:00",
+  "dernier_traite": "2026-12-27 04:00:00",
+  "derniere_decision": "2026-12-27 00:00:00",
   "position": 0,
   "robot": 0.9348840048678563,
-  "garder": 0.6034165415791025,
+  "garder": 0.6046155809066317,
   "frais": 2.352364095940871,
   "changements": 8,
   "decisions": [
@@ -1616,6 +1626,20 @@
      0
     ],
     "change": false
+   },
+   {
+    "date": "2026-12-27 00:00:00",
+    "fin": "2026-12-27 04:00:00",
+    "initial": false,
+    "signal": "DEHORS",
+    "ancien": "DEHORS",
+    "prix": 0.8033,
+    "votes": [
+     0,
+     0,
+     0
+    ],
+    "change": false
    }
   ],
   "votes": [
@@ -1629,11 +1653,11 @@
   "short_base": null
  },
  "achat_seul:XLMUSDT": {
-  "dernier_traite": "2026-12-26 04:00:00",
-  "derniere_decision": "2026-12-26 00:00:00",
+  "dernier_traite": "2026-12-27 04:00:00",
+  "derniere_decision": "2026-12-27 00:00:00",
   "position": 0,
   "robot": 1.0615678673806932,
-  "garder": 0.6332085399449021,
+  "garder": 0.6381597796143235,
   "frais": 2.995306238476801,
   "changements": 10,
   "decisions": [
@@ -2574,12 +2598,26 @@
      1
     ],
     "change": false
+   },
+   {
+    "date": "2026-12-27 00:00:00",
+    "fin": "2026-12-27 04:00:00",
+    "initial": false,
+    "signal": "DEHORS",
+    "ancien": "DEHORS",
+    "prix": 0.115,
+    "votes": [
+     0,
+     0,
+     0
+    ],
+    "change": false
    }
   ],
   "votes": [
    0,
    0,
-   1
+   0
   ],
   "prix_reference": 0.1184,
   "signal_depuis": "2026-12-11 00:00:00",
@@ -2587,13 +2625,13 @@
   "short_base": null
  },
  "achat_seul:SOLUSDT": {
-  "dernier_traite": "2026-12-26 04:00:00",
-  "derniere_decision": "2026-12-26 00:00:00",
-  "position": 0,
-  "robot": 0.9670367549947874,
-  "garder": 0.5651815605516721,
-  "frais": 0.5896610264984363,
-  "changements": 2,
+  "dernier_traite": "2026-12-27 04:00:00",
+  "derniere_decision": "2026-12-27 00:00:00",
+  "position": 1,
+  "robot": 0.9725247370605032,
+  "garder": 0.568482854713773,
+  "frais": 0.8793368864571249,
+  "changements": 3,
   "decisions": [
    {
     "date": "2026-10-21 00:00:00",
@@ -3532,24 +3570,38 @@
      1
     ],
     "change": false
+   },
+   {
+    "date": "2026-12-27 00:00:00",
+    "fin": "2026-12-27 04:00:00",
+    "initial": false,
+    "signal": "ACHETER",
+    "ancien": "DEHORS",
+    "prix": 59.84,
+    "votes": [
+     0,
+     1,
+     1
+    ],
+    "change": true
    }
   ],
   "votes": [
    0,
-   0,
+   1,
    1
   ],
-  "prix_reference": 55.83,
-  "signal_depuis": "2026-12-16 00:00:00",
+  "prix_reference": 59.84,
+  "signal_depuis": "2026-12-27 00:00:00",
   "short_rel": null,
   "short_base": null
  },
  "achat_seul:DOTUSDT": {
-  "dernier_traite": "2026-12-26 04:00:00",
-  "derniere_decision": "2026-12-26 00:00:00",
+  "dernier_traite": "2026-12-27 04:00:00",
+  "derniere_decision": "2026-12-27 00:00:00",
   "position": 0,
   "robot": 0.9557035301367769,
-  "garder": 0.4636199484092866,
+  "garder": 0.465337059329321,
   "frais": 1.7329066235746156,
   "changements": 6,
   "decisions": [
@@ -4490,6 +4542,20 @@
      0
     ],
     "change": false
+   },
+   {
+    "date": "2026-12-27 00:00:00",
+    "fin": "2026-12-27 04:00:00",
+    "initial": false,
+    "signal": "DEHORS",
+    "ancien": "DEHORS",
+    "prix": 0.537,
+    "votes": [
+     1,
+     0,
+     0
+    ],
+    "change": false
    }
   ],
   "votes": [
@@ -4503,11 +4569,11 @@
   "short_base": null
  },
  "achat_seul:AVAXUSDT": {
-  "dernier_traite": "2026-12-26 04:00:00",
-  "derniere_decision": "2026-12-26 00:00:00",
+  "dernier_traite": "2026-12-27 04:00:00",
+  "derniere_decision": "2026-12-27 00:00:00",
   "position": 0,
   "robot": 0.9443797364790725,
-  "garder": 0.5936248196248205,
+  "garder": 0.5936248196248203,
   "frais": 1.1540026454114705,
   "changements": 4,
   "decisions": [
@@ -5448,12 +5514,26 @@
      1
     ],
     "change": true
+   },
+   {
+    "date": "2026-12-27 00:00:00",
+    "fin": "2026-12-27 04:00:00",
+    "initial": false,
+    "signal": "DEHORS",
+    "ancien": "DEHORS",
+    "prix": 5.714,
+    "votes": [
+     0,
+     0,
+     0
+    ],
+    "change": false
    }
   ],
   "votes": [
    0,
    0,
-   1
+   0
   ],
   "prix_reference": 5.796,
   "signal_depuis": "2026-12-26 00:00:00",
@@ -5461,11 +5541,11 @@
   "short_base": null
  },
  "achat_vente:ETHUSDT": {
-  "dernier_traite": "2026-12-26 04:00:00",
-  "derniere_decision": "2026-12-26 00:00:00",
+  "dernier_traite": "2026-12-27 04:00:00",
+  "derniere_decision": "2026-12-27 00:00:00",
   "position": 1,
-  "robot": 1.1797835938620689,
-  "garder": 0.6404934480219286,
+  "robot": 1.1972330530412698,
+  "garder": 0.6499665957533854,
   "frais": 2.3859024508427944,
   "changements": 7,
   "decisions": [
@@ -6406,6 +6486,20 @@
      1
     ],
     "change": false
+   },
+   {
+    "date": "2026-12-27 00:00:00",
+    "fin": "2026-12-27 04:00:00",
+    "initial": false,
+    "signal": "ACHETER",
+    "ancien": "ACHETER",
+    "prix": 1579.78,
+    "votes": [
+     1,
+     1,
+     1
+    ],
+    "change": false
    }
   ],
   "votes": [
@@ -6419,11 +6513,11 @@
   "short_rel": null
  },
  "achat_vente:XRPUSDT": {
-  "dernier_traite": "2026-12-26 04:00:00",
-  "derniere_decision": "2026-12-26 00:00:00",
+  "dernier_traite": "2026-12-27 04:00:00",
+  "derniere_decision": "2026-12-27 00:00:00",
   "position": -1,
-  "robot": 1.4000236139566702,
-  "garder": 0.6034165415791025,
+  "robot": 1.3967448701300735,
+  "garder": 0.6046155809066317,
   "frais": 3.1600033849418483,
   "changements": 10,
   "decisions": [
@@ -7364,24 +7458,38 @@
      0
     ],
     "change": false
+   },
+   {
+    "date": "2026-12-27 00:00:00",
+    "fin": "2026-12-27 04:00:00",
+    "initial": false,
+    "signal": "VENDRE",
+    "ancien": "VENDRE",
+    "prix": 0.8033,
+    "votes": [
+     -1,
+     -1,
+     -1
+    ],
+    "change": false
    }
   ],
   "votes": [
    -1,
    -1,
-   0
+   -1
   ],
   "prix_reference": 0.7442,
   "signal_depuis": "2026-12-17 00:00:00",
   "short_base": 1.5250257223456571,
-  "short_rel": 1.081967213114753
+  "short_rel": 1.084117172803009
  },
  "achat_vente:ADAUSDT": {
-  "dernier_traite": "2026-12-26 04:00:00",
-  "derniere_decision": "2026-12-26 00:00:00",
+  "dernier_traite": "2026-12-27 04:00:00",
+  "derniere_decision": "2026-12-27 00:00:00",
   "position": -1,
-  "robot": 1.6079345995921182,
-  "garder": 0.5715304796055564,
+  "robot": 1.6105597989383913,
+  "garder": 0.5706353653070353,
   "frais": 1.8689916395608077,
   "changements": 5,
   "decisions": [
@@ -8322,6 +8430,20 @@
      0
     ],
     "change": false
+   },
+   {
+    "date": "2026-12-27 00:00:00",
+    "fin": "2026-12-27 04:00:00",
+    "initial": false,
+    "signal": "VENDRE",
+    "ancien": "VENDRE",
+    "prix": 0.1265,
+    "votes": [
+     -1,
+     -1,
+     0
+    ],
+    "change": false
    }
   ],
   "votes": [
@@ -8332,14 +8454,14 @@
   "prix_reference": 0.1251,
   "signal_depuis": "2026-12-14 00:00:00",
   "short_base": 1.642062191093664,
-  "short_rel": 1.0207833733013578
+  "short_rel": 1.0191846522781762
  },
  "achat_vente:DOGEUSDT": {
-  "dernier_traite": "2026-12-26 04:00:00",
-  "derniere_decision": "2026-12-26 00:00:00",
+  "dernier_traite": "2026-12-27 04:00:00",
+  "derniere_decision": "2026-12-27 00:00:00",
   "position": -1,
-  "robot": 1.4091497252501648,
-  "garder": 0.6041972634679128,
+  "robot": 1.421988708371497,
+  "garder": 0.5986833967357982,
   "frais": 1.7697799670368082,
   "changements": 6,
   "decisions": [
@@ -9280,6 +9402,20 @@
      -1
     ],
     "change": false
+   },
+   {
+    "date": "2026-12-27 00:00:00",
+    "fin": "2026-12-27 04:00:00",
+    "initial": false,
+    "signal": "VENDRE",
+    "ancien": "VENDRE",
+    "prix": 0.04847,
+    "votes": [
+     0,
+     -1,
+     -1
+    ],
+    "change": false
    }
   ],
   "votes": [
@@ -9290,14 +9426,14 @@
   "prix_reference": 0.04935,
   "signal_depuis": "2026-12-23 00:00:00",
   "short_base": 1.4080084823060466,
-  "short_rel": 0.9991894630192502
+  "short_rel": 0.990070921985815
  },
  "achat_vente:SOLUSDT": {
-  "dernier_traite": "2026-12-26 04:00:00",
-  "derniere_decision": "2026-12-26 00:00:00",
+  "dernier_traite": "2026-12-27 04:00:00",
+  "derniere_decision": "2026-12-27 00:00:00",
   "position": -1,
-  "robot": 1.2923189214498223,
-  "garder": 0.5651815605516721,
+  "robot": 1.2835769109645614,
+  "garder": 0.568482854713773,
   "frais": 1.2527180503789848,
   "changements": 4,
   "decisions": [
@@ -10238,6 +10374,20 @@
      -1
     ],
     "change": false
+   },
+   {
+    "date": "2026-12-27 00:00:00",
+    "fin": "2026-12-27 04:00:00",
+    "initial": false,
+    "signal": "VENDRE",
+    "ancien": "VENDRE",
+    "prix": 59.84,
+    "votes": [
+     -1,
+     -1,
+     -1
+    ],
+    "change": false
    }
   ],
   "votes": [
@@ -10248,14 +10398,14 @@
   "prix_reference": 55.83,
   "signal_depuis": "2026-12-16 00:00:00",
   "short_base": 1.3944755582633124,
-  "short_rel": 1.0732581049614927
+  "short_rel": 1.0795271359484166
  },
  "achat_vente:LTCUSDT": {
-  "dernier_traite": "2026-12-26 04:00:00",
-  "derniere_decision": "2026-12-26 00:00:00",
+  "dernier_traite": "2026-12-27 04:00:00",
+  "derniere_decision": "2026-12-27 00:00:00",
   "position": -1,
-  "robot": 1.32039769030579,
-  "garder": 0.6766023096942101,
+  "robot": 1.3156877846454123,
+  "garder": 0.6813122153545879,
   "frais": 0.18721875000000002,
   "changements": 1,
   "decisions": [
@@ -11196,6 +11346,20 @@
      -1
     ],
     "change": false
+   },
+   {
+    "date": "2026-12-27 00:00:00",
+    "fin": "2026-12-27 04:00:00",
+    "initial": false,
+    "signal": "VENDRE",
+    "ancien": "VENDRE",
+    "prix": 41.81,
+    "votes": [
+     -1,
+     -1,
+     -1
+    ],
+    "change": false
    }
   ],
   "votes": [
@@ -11206,14 +11370,14 @@
   "prix_reference": 61.48,
   "signal_depuis": "2026-10-21 00:00:00",
   "short_base": 0.9985,
-  "short_rel": 0.6776187378009106
+  "short_rel": 0.6823357189329864
  },
  "achat_vente:DOTUSDT": {
-  "dernier_traite": "2026-12-26 04:00:00",
-  "derniere_decision": "2026-12-26 00:00:00",
+  "dernier_traite": "2026-12-27 04:00:00",
+  "derniere_decision": "2026-12-27 00:00:00",
   "position": -1,
-  "robot": 1.4261661077465158,
-  "garder": 0.4636199484092866,
+  "robot": 1.4210174936391275,
+  "garder": 0.465337059329321,
   "frais": 2.5845520615588793,
   "changements": 7,
   "decisions": [
@@ -12154,6 +12318,20 @@
      -1
     ],
     "change": false
+   },
+   {
+    "date": "2026-12-27 00:00:00",
+    "fin": "2026-12-27 04:00:00",
+    "initial": false,
+    "signal": "VENDRE",
+    "ancien": "VENDRE",
+    "prix": 0.537,
+    "votes": [
+     -1,
+     -1,
+     -1
+    ],
+    "change": false
    }
   ],
   "votes": [
@@ -12164,14 +12342,14 @@
   "prix_reference": 0.547,
   "signal_depuis": "2026-12-16 00:00:00",
   "short_base": 1.4081459583706584,
-  "short_rel": 0.9872029250457045
+  "short_rel": 0.9908592321755034
  },
  "achat_vente:AVAXUSDT": {
-  "dernier_traite": "2026-12-26 04:00:00",
-  "derniere_decision": "2026-12-26 00:00:00",
+  "dernier_traite": "2026-12-27 04:00:00",
+  "derniere_decision": "2026-12-27 00:00:00",
   "position": -1,
   "robot": 1.3766614300681865,
-  "garder": 0.5936248196248205,
+  "garder": 0.5936248196248203,
   "frais": 1.0105975899761144,
   "changements": 3,
   "decisions": [
@@ -13112,6 +13290,20 @@
      -1
     ],
     "change": false
+   },
+   {
+    "date": "2026-12-27 00:00:00",
+    "fin": "2026-12-27 04:00:00",
+    "initial": false,
+    "signal": "VENDRE",
+    "ancien": "VENDRE",
+    "prix": 5.714,
+    "votes": [
+     -1,
+     -1,
+     -1
+    ],
+    "change": false
    }
   ],
   "votes": [
@@ -13122,6 +13314,6 @@
   "prix_reference": 8.069,
   "signal_depuis": "2026-11-13 00:00:00",
   "short_base": 1.0711939324223922,
-  "short_rel": 0.7148345519890943
+  "short_rel": 0.7148345519890942
  }
 }
