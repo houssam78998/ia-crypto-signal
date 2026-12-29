@@ -6,6 +6,8 @@
   debut = pd.Timestamp.now(tz="UTC").tz_localize(None).normalize() - pd.Timedelta(days=200)
 /home/runner/work/ia-crypto-signal/ia-crypto-signal/indices/run.py:112: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
   nouveau = nouveau[(nouveau.index + pd.Timedelta(hours=22) <= maintenant) & (nouveau["Close"] > 0) & (nouveau["Low"] > 0)]
+/home/runner/work/ia-crypto-signal/ia-crypto-signal/indices/run.py:183: FutureWarning: np.append converted Python numeric scalars to arrays before choosing the result dtype, producing dtype float64. This behavior will change in a future release, these inputs will use dtype float32, which may round values differently or raise an error. Use np.concatenate((arr, values), axis=None) for the future behavior; add dtype='float64' to that call to keep the current result.
+  o = np.append(obs, float(pos)).astype(np.float32)
 /home/runner/work/ia-crypto-signal/ia-crypto-signal/indices/run.py:279: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
   elif maintenant >= PAPER_END + pd.Timedelta(days=1):
 /home/runner/work/ia-crypto-signal/ia-crypto-signal/indices/run.py:279: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
@@ -21,11 +23,11 @@
 /home/runner/work/ia-crypto-signal/ia-crypto-signal/indices/run.py:309: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
   "frais_pct": FRAIS * 100, "termine": bool(maintenant >= PAPER_END + pd.Timedelta(days=1))},
   Databento EQUS.MINI QQQ : coût estimé 0.0002 $
-  QQQ : source Databento EQUS.MINI (coût 0.0002 $), écart de prix 0.14%, 28 jour(s) après le 2026-11-13
-QQQ : 6992 jours, dernière clôture 2026-12-24 à 679.49
+  QQQ : source Databento EQUS.MINI (coût 0.0002 $), écart de prix 0.14%, 29 jour(s) après le 2026-11-13
+QQQ : 6993 jours, dernière clôture 2026-12-28 à 679.04
   Databento EQUS.MINI SPY : coût estimé 0.0002 $
-  SPY : source Databento EQUS.MINI (coût 0.0002 $), écart de prix 0.20%, 28 jour(s) après le 2026-11-13
-SPY : 5492 jours, dernière clôture 2026-12-24 à 739.53
-Nasdaq — achat seulement | c2 ACHETER 1071.89 $ (garder 1027.96 $) ; c3 ACHETER 1027.96 $ (garder 1027.96 $)
-Nasdaq — achat et vente | c2 VENDRE 1023.04 $ (garder 1027.96 $) ; c3 VENDRE 1024.99 $ (garder 1027.96 $)
-S&P 500 — achat seulement | c2 ACHETER 1013.33 $ (garder 1004.50 $) ; c3 ACHETER 1004.50 $ (garder 1004.50 $)
+  SPY : source Databento EQUS.MINI (coût 0.0002 $), écart de prix 0.20%, 29 jour(s) après le 2026-11-13
+SPY : 5493 jours, dernière clôture 2026-12-28 à 738.96
+Nasdaq — achat seulement | c2 ACHETER 1071.18 $ (garder 1027.28 $) ; c3 ACHETER 1027.28 $ (garder 1027.28 $)
+Nasdaq — achat et vente | c2 VENDRE 1023.71 $ (garder 1027.28 $) ; c3 VENDRE 1025.67 $ (garder 1027.28 $)
+S&P 500 — achat seulement | c2 ACHETER 1012.55 $ (garder 1003.73 $) ; c3 ACHETER 1003.73 $ (garder 1003.73 $)
