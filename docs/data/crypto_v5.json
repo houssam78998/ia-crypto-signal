@@ -1,6 +1,6 @@
 {
- "genere_le": "2026-12-28 08:20 UTC",
- "donnees_jusqu_au": "2026-12-27",
+ "genere_le": "2026-12-29 08:27 UTC",
+ "donnees_jusqu_au": "2026-12-28",
  "test": {
   "debut": "2026-10-20",
   "fin": "2027-04-20",
@@ -9,15 +9,15 @@
   "slippage_pct": 0.05,
   "filtre_jours": 100,
   "modele_cutoff": "2026-10-17",
-  "jours_ecoules": 68,
+  "jours_ecoules": 69,
   "jours_total": 182
  },
  "commence": true,
  "signal": {
-  "date_calcul": "2026-12-27",
-  "applicable_le": "2026-12-28",
+  "date_calcul": "2026-12-28",
+  "applicable_le": "2026-12-29",
   "filtre": false,
-  "btc_vs_moy100": -28.3,
+  "btc_vs_moy100": -28.4,
   "poids": [],
   "actions": []
  },
@@ -31,7 +31,7 @@
  "v4_pire_baisse_pct": -5.94,
  "btc_pire_baisse_pct": -48.77,
  "v4_rendement_pct": -4.9,
- "btc_rendement_pct": -41.4,
+ "btc_rendement_pct": -41.7,
  "courbe": [
   [
    "2026-10-21",
@@ -299,6 +299,10 @@
   ],
   [
    "2026-12-27",
+   838.61
+  ],
+  [
+   "2026-12-28",
    838.61
   ]
  ],
@@ -570,6 +574,10 @@
   [
    "2026-12-27",
    950.95
+  ],
+  [
+   "2026-12-28",
+   950.95
   ]
  ],
  "btc_courbe": [
@@ -840,31 +848,13 @@
   [
    "2026-12-27",
    586.04
+  ],
+  [
+   "2026-12-28",
+   582.98
   ]
  ],
  "historique": [
-  {
-   "date": "2026-10-28",
-   "filtre": true,
-   "poids": {
-    "BNB": 30.6,
-    "BCH": 20.3,
-    "BTC": 12.3,
-    "LTC": 7.1,
-    "TRX": 6.7,
-    "XRP": 4.1,
-    "SOL": 3.7,
-    "ETH": 3.0,
-    "DOGE": 2.1,
-    "LINK": 2.0,
-    "ATOM": 2.0,
-    "AVAX": 1.6,
-    "XLM": 1.5,
-    "ADA": 1.5,
-    "DOT": 1.5
-   },
-   "valeur": 966.21
-  },
   {
    "date": "2026-10-29",
    "filtre": true,
@@ -1327,6 +1317,12 @@
   },
   {
    "date": "2026-12-26",
+   "filtre": false,
+   "poids": {},
+   "valeur": 838.61
+  },
+  {
+   "date": "2026-12-27",
    "filtre": false,
    "poids": {},
    "valeur": 838.61
