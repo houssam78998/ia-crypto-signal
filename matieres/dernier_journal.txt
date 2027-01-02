@@ -6,8 +6,6 @@
   b = b[b.index + pd.Timedelta(hours=4) <= h["ts"].max() + pd.Timedelta(hours=1)]     # seulement les bougies terminées
 /home/runner/work/ia-crypto-signal/ia-crypto-signal/matieres/run.py:129: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
   b = b[b.index + pd.Timedelta(hours=4) <= h["ts"].max() + pd.Timedelta(hours=1)]     # seulement les bougies terminées
-/home/runner/work/ia-crypto-signal/ia-crypto-signal/matieres/run.py:181: FutureWarning: np.append converted Python numeric scalars to arrays before choosing the result dtype, producing dtype float64. This behavior will change in a future release, these inputs will use dtype float32, which may round values differently or raise an error. Use np.concatenate((arr, values), axis=None) for the future behavior; add dtype='float64' to that call to keep the current result.
-  obs = np.append(OBS[i], float(S["position"])).astype(np.float32)
 /home/runner/work/ia-crypto-signal/ia-crypto-signal/matieres/run.py:226: FutureWarning: np.append converted Python numeric scalars to arrays before choosing the result dtype, producing dtype float64. This behavior will change in a future release, these inputs will use dtype float32, which may round values differently or raise an error. Use np.concatenate((arr, values), axis=None) for the future behavior; add dtype='float64' to that call to keep the current result.
   obs_now = np.append(OBS[-1], float(S["position"])).astype(np.float32)
 /home/runner/work/ia-crypto-signal/ia-crypto-signal/matieres/run.py:233: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
@@ -32,8 +30,6 @@
   b = b[b.index + pd.Timedelta(hours=4) <= h["ts"].max() + pd.Timedelta(hours=1)]     # seulement les bougies terminées
 /home/runner/work/ia-crypto-signal/ia-crypto-signal/matieres/run.py:129: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
   b = b[b.index + pd.Timedelta(hours=4) <= h["ts"].max() + pd.Timedelta(hours=1)]     # seulement les bougies terminées
-/home/runner/work/ia-crypto-signal/ia-crypto-signal/matieres/run.py:181: FutureWarning: np.append converted Python numeric scalars to arrays before choosing the result dtype, producing dtype float64. This behavior will change in a future release, these inputs will use dtype float32, which may round values differently or raise an error. Use np.concatenate((arr, values), axis=None) for the future behavior; add dtype='float64' to that call to keep the current result.
-  obs = np.append(OBS[i], float(S["position"])).astype(np.float32)
 /home/runner/work/ia-crypto-signal/ia-crypto-signal/matieres/run.py:226: FutureWarning: np.append converted Python numeric scalars to arrays before choosing the result dtype, producing dtype float64. This behavior will change in a future release, these inputs will use dtype float32, which may round values differently or raise an error. Use np.concatenate((arr, values), axis=None) for the future behavior; add dtype='float64' to that call to keep the current result.
   obs_now = np.append(OBS[-1], float(S["position"])).astype(np.float32)
 /home/runner/work/ia-crypto-signal/ia-crypto-signal/matieres/run.py:233: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
@@ -42,7 +38,7 @@
   "signal_depuis_fin": str(pd.Timestamp(S["signal_depuis"]) + pd.Timedelta(hours=4)) if S["signal_depuis"] else None, "prix_reference": S["prix_reference"],
 /home/runner/work/ia-crypto-signal/ia-crypto-signal/matieres/run.py:246: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
   "dernier_changement": last, "prix_actuel": float(info["prix"].iloc[-1]), "bougie": str(info["t"].iloc[-1] + pd.Timedelta(hours=4)),
-Databento : 2026-12-28T17:00:00 → 2026-12-31T18:00:00, coût estimé 0.0016 $
-Argent: DEHORS | robot 869.32 $ | garder 727.04 $
-Bovins: ACHETER | robot 1072.37 $ | garder 976.62 $
-Cuivre: DEHORS | robot 924.04 $ | garder 902.03 $
+Databento : 2026-12-29T17:00:00 → 2027-01-01T18:00:00, coût estimé 0.0012 $
+Argent: DEHORS | robot 869.32 $ | garder 727.72 $
+Bovins: ACHETER | robot 1070.73 $ | garder 975.12 $
+Cuivre: DEHORS | robot 924.04 $ | garder 898.6 $
