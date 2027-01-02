@@ -1,5 +1,5 @@
 {
- "genere_le": "2027-01-01 03:46 UTC",
+ "genere_le": "2027-01-02 03:25 UTC",
  "donnees_jusqu_au": "2026-12-31",
  "sources": {
   "QQQ": "Databento EQUS.MINI (coût 0.0002 $)",
@@ -9,7 +9,7 @@
   "debut": "2026-11-17",
   "fin": "2027-05-17",
   "capital": 1000.0,
-  "jours_ecoules": 45,
+  "jours_ecoules": 46,
   "jours_total": 181,
   "frais_pct": 0.05,
   "termine": false
